@@ -5,6 +5,7 @@ Copyright 2026 AI Intelligent Services. All rights reserved.
 This repository is a portfolio. You are welcome to read it, link to it and share those links.
 
 - **Text, screenshots, drawings and product names** may not be copied, republished or used to train models without written permission.
+- **The [film](https://crestrondude.github.io/portfolio/film/)** is there to be passed on. You may post it, show it and put it on your own page, as long as it stays whole and unchanged.
 - **The code in `samples/`** is here so you can see how the code looks and how it is tested. Please ask before you reuse it.
 - **The products shown here are private.** Their source code isn't in this repository and isn't licensed by it.
 

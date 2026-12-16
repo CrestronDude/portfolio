@@ -63,7 +63,7 @@ A local shop's lost website, rebuilt with online booking.
 
 Where I started: programming rooms, lights, shades and sound.
 
-- **What I do:** Crestron, RTI and Q-SYS programming for homes, offices and boats, with lighting scenes, motorized shades, whole-home audio, home theatre and meeting rooms
+- **What I do:** Crestron, Q-SYS, AMX and RTI programming for homes, offices and boats, with lighting scenes, motorized shades, whole-home audio, home theatre and meeting rooms
 - **Why it matters here:** hardware teaches you to plan for the unplugged cable, the slow reply and the person who presses the button twice. Every product in this portfolio is built with that habit.
 
 ## 4K upscaling prototype

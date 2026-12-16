@@ -28,7 +28,7 @@ When a meeting room fails, people find out at the start of the call. Support tea
 - Ranks every incident by the next meeting it puts at risk
 - Opens a 3D globe that drills down from site to building to room to device
 - Opens a remote for any room from a QR code, with every press logged
-- Controls AV gear from one library: 17 drivers and 45 commands, for makers such as Sony, Shure, Q-SYS, Extron, Samsung and LG
+- Controls AV gear from one library: 17 drivers and 45 commands, for makers such as Crestron, AMX, Q-SYS, Extron, Sony, Samsung, LG and Shure
 - Holds updates until the room is idle
 
 **For the people who answer for it**

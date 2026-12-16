@@ -8,6 +8,19 @@ Every SDK and platform here was used in something real. The last column says whe
 
 [AI and agents](#ai-and-agents) | [Web and SaaS](#web-and-saas) | [TV apps](#tv-apps) | [Phone and car](#phone-and-car) | [Windows and desktop](#windows-and-desktop) | [Voice and smart home](#voice-and-smart-home) | [AV and control](#av-and-control) | [Video and streaming](#video-and-streaming) | [Cloud and operations](#cloud-and-operations) | [Testing](#testing) | [Languages](#languages)
 
+## TV apps
+
+| SDK or platform | What I used it for | Where |
+|---|---|---|
+| React Native for Vega OS | Apps for Amazon's newest Fire TV system | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live. [DealerSign](work/dealersign.md) and [Smart Home Hub](work/smart-home-hub.md), tested on sticks |
+| react-native-tvos, Kotlin | Fire OS, Android TV and Google TV | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live on Fire OS |
+| Media3 and ExoPlayer, W3C media | Playback tuned for each platform | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
+| BrightScript, SceneGraph, BrighterScript | A native Roku app | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), tested |
+| Amazon In-App Purchasing, Appstore SDK | Subscriptions on Fire TV | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
+| Google Play Billing 9, Roku Pay | Subscriptions on Android TV and Roku | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), tested |
+| Amazon App Submission API | Store releases from a script | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
+| Samsung Tizen, LG webOS, BrightSign | Signage through one web player | [DealerSign](work/dealersign.md), built for these, not yet run on them |
+
 ## AI and agents
 
 | SDK or platform | What I used it for | Where |
@@ -43,18 +56,17 @@ Every SDK and platform here was used in something real. The last column says whe
 | Chrome extension | Clipping a web page into a quote | [Cahoni](work/cahoni.md), live |
 | Weather, news and city open data | Environment Canada, US National Weather Service, RSS, City of Toronto | [DealerSign](work/dealersign.md), live |
 
-## TV apps
+## AV and control
 
-| SDK or platform | What I used it for | Where |
+| System | What I used it for | Where |
 |---|---|---|
-| React Native for Vega OS | Apps for Amazon's newest Fire TV system | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live. [DealerSign](work/dealersign.md) and [Smart Home Hub](work/smart-home-hub.md), tested on sticks |
-| react-native-tvos, Kotlin | Fire OS, Android TV and Google TV | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live on Fire OS |
-| Media3 and ExoPlayer, W3C media | Playback tuned for each platform | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
-| BrightScript, SceneGraph, BrighterScript | A native Roku app | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), tested |
-| Amazon In-App Purchasing, Appstore SDK | Subscriptions on Fire TV | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
-| Google Play Billing 9, Roku Pay | Subscriptions on Android TV and Roku | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), tested |
-| Amazon App Submission API | Store releases from a script | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
-| Samsung Tizen, LG webOS, BrightSign | Signage through one web player | [DealerSign](work/dealersign.md), built for these, not yet run on them |
+| Crestron, Q-SYS, AMX, RTI | Programming homes, offices and boats | [AV practice](work/more.md#smart-home-and-av-practice), in the field |
+| Microsoft Teams Rooms | Monitoring, self-repair and updates | [Atlas](work/atlas.md), live |
+| Microsoft 365: Graph, Intune, Exchange, SharePoint | Room calendars, call records, service health and device compliance | [Atlas](work/atlas.md), tested against stand-ins, not yet on a real tenant |
+| Crestron, AMX, Q-SYS, Extron, Kramer, Sony, Samsung, LG, Shure, PJLink | One control library: 17 drivers, 45 commands | [Atlas](work/atlas.md), live |
+| Dante | Reading audio routes and clock health | [Atlas](work/atlas.md), live |
+| HDMI-CEC, Samsung MDC, LG RS-232 | Display power from a small player | [DealerSign](work/dealersign.md), written, not yet run on hardware |
+| Raspberry Pi 5, Python, systemd | A signage player with signed updates | [DealerSign](work/dealersign.md), tested |
 
 ## Phone and car
 
@@ -78,26 +90,6 @@ Every SDK and platform here was used in something real. The last column says whe
 | AppContainer | A sandbox for code a model wrote | [Tandem](work/tandem.md), in daily use |
 | Electron | Windows and macOS apps from a web product | [Cahoni](work/cahoni.md), live |
 
-## Voice and smart home
-
-| SDK or platform | What I used it for | Where |
-|---|---|---|
-| Alexa Smart Home API v3 | 17 capability interfaces and state reports | [Smart Home Hub](work/smart-home-hub.md), prototype, passed Amazon's automated validation |
-| Alexa custom skills | Questions about the house | [Smart Home Hub](work/smart-home-hub.md), prototype |
-| Home Assistant WebSocket and REST APIs | Live states, commands and device pairing | [Smart Home Hub](work/smart-home-hub.md), prototype |
-| Zigbee, Z-Wave and Matter | Pairing screens, through Home Assistant | [Smart Home Hub](work/smart-home-hub.md), prototype |
-
-## AV and control
-
-| System | What I used it for | Where |
-|---|---|---|
-| Crestron, RTI, Q-SYS | Programming homes, offices and boats | [AV practice](work/more.md#smart-home-and-av-practice), in the field |
-| Microsoft Teams Rooms | Monitoring, self-repair and updates | [Atlas](work/atlas.md), live |
-| Sony, Shure, Q-SYS, Extron, Kramer, Samsung, LG, PJLink | One control library: 17 drivers, 45 commands | [Atlas](work/atlas.md), live |
-| Dante | Reading audio routes and clock health | [Atlas](work/atlas.md), live |
-| HDMI-CEC, Samsung MDC, LG RS-232 | Display power from a small player | [DealerSign](work/dealersign.md), written, not yet run on hardware |
-| Raspberry Pi 5, Python, systemd | A signage player with signed updates | [DealerSign](work/dealersign.md), tested |
-
 ## Video and streaming
 
 | Protocol or tool | What I used it for | Where |
@@ -108,6 +100,15 @@ Every SDK and platform here was used in something real. The last column says whe
 | FFmpeg | Transcoding, inspection, film rendering | [Media server](work/live-media-server.md), tested. [Motion studio](work/more.md#motion-studio), in use |
 | M3U, XMLTV | Playlists and TV guides at scale | [PREMIUM NOVA PLAYER](work/premium-nova-player.md), live |
 | VMAF, PSNR, SSIM | Measuring picture quality | [Upscaler](work/more.md#4k-upscaling-prototype), prototype |
+
+## Voice and smart home
+
+| SDK or platform | What I used it for | Where |
+|---|---|---|
+| Alexa Smart Home API v3 | 17 capability interfaces and state reports | [Smart Home Hub](work/smart-home-hub.md), prototype, passed Amazon's automated validation |
+| Alexa custom skills | Questions about the house | [Smart Home Hub](work/smart-home-hub.md), prototype |
+| Home Assistant WebSocket and REST APIs | Live states, commands and device pairing | [Smart Home Hub](work/smart-home-hub.md), prototype |
+| Zigbee, Z-Wave and Matter | Pairing screens, through Home Assistant | [Smart Home Hub](work/smart-home-hub.md), prototype |
 
 ## Cloud and operations
 

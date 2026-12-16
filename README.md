@@ -13,9 +13,11 @@
 
 I'm CrestronDude, a full-stack and AI developer in Ontario, Canada. I started out programming Crestron rooms. Now I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between.
 
-**[Walk through the hall](https://crestrondude.github.io/portfolio/)** to see the work running, break it and watch it recover. Or read on here: every project has its own page, with the architecture, the results and the bugs that taught me something.
+**[Walk through the hall](https://crestrondude.github.io/portfolio/)** to see the work running, break it and watch it recover, or [watch the film](https://crestrondude.github.io/portfolio/film/) in 43 seconds. Or read on here: every project has its own page, with the architecture, the results and the bugs that taught me something.
 
-**Looking for someone to build yours?** [Sketch it](https://crestrondude.github.io/portfolio/start/) and the site draws the system while you choose. Or just write to [admin@intelligentai.services](mailto:admin@intelligentai.services).
+**Open for projects:** [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) for Roku, Vega OS and Fire TV, [web](https://crestrondude.github.io/portfolio/services/web-and-saas/) and [AI](https://crestrondude.github.io/portfolio/services/ai-agents/) work, [Crestron, Q-SYS, AMX and Microsoft 365](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/). [Sketch yours](https://crestrondude.github.io/portfolio/start/) and the site draws the system while you choose, or write to [admin@intelligentai.services](mailto:admin@intelligentai.services).
+
+There is also a page for [developers](https://crestrondude.github.io/portfolio/developers/), with the wiring and the tests, and one for [investors](https://crestrondude.github.io/portfolio/investors/), with the state of every product.
 
 ## Work
 
@@ -86,14 +88,14 @@ I'm CrestronDude, a full-stack and AI developer in Ontario, Canada. I started ou
 
 | You need | I have already built |
 |---|---|
+| A TV app | [One player](work/premium-nova-player.md) across Vega OS, Fire OS, Android TV and Roku |
 | An AI feature people can trust at work | [Digital workers](work/ai-digital-humans.md) that wait for a person before a refund, and [quotes by voice](work/cahoni.md) where code does the sums |
 | A SaaS product, from sign-up to billing | [DealerSign](work/dealersign.md), with every customer's data kept apart inside the database |
-| A TV app | [One player](work/premium-nova-player.md) across Vega OS, Fire OS, Android TV and Roku |
-| A phone app that reaches the car | An [alarm app](work/in-car-home-alarm.md) for iPhone, Android, CarPlay and Android Auto |
 | Rooms, screens or devices watched from one place | [Atlas](work/atlas.md), from the agent in the room to the board on the wall |
-| Alexa, Siri or voice control | An [Alexa skill on AWS](work/smart-home-hub.md), and voice built into a web app |
-| A Windows or Mac app | A [native Windows app](work/premium-nova-player.md) in C#, and [desktop apps](work/cahoni.md) for both |
+| A phone app that reaches the car | An [alarm app](work/in-car-home-alarm.md) for iPhone, Android, CarPlay and Android Auto |
 | Live video, in and out | A [media server](work/live-media-server.md) that speaks HLS, DASH, SRT, RTMP, RTSP and WebRTC |
+| A Windows or Mac app | A [native Windows app](work/premium-nova-player.md) in C#, and [desktop apps](work/cahoni.md) for both |
+| Alexa, Siri or voice control | An [Alexa skill on AWS](work/smart-home-hub.md), and voice built into a web app |
 | A website people remember | [This one](work/more.md#this-portfolio), drawn live in the browser by a 3D engine of my own |
 | Your own team using AI well | [Tandem](work/tandem.md), where every requirement carries the command that proves it |
 
