@@ -24,9 +24,9 @@ A hall you can walk through, with a case study behind every screen.
 <sub>One live frame of the hall, taken apart.</sub>
 
 - **Status:** live at [crestrondude.github.io/portfolio](https://crestrondude.github.io/portfolio/)
-- **What it does:** walks a camera past ten lit screens, lets you break a product and watch it recover, draws your system while you describe it, and answers questions about the work
+- **What it does:** walks a camera past ten lit screens, lets you break a product and watch it recover, draws your system while you describe it, and answers questions about the work, from you or from [your own AI assistant](https://crestrondude.github.io/portfolio/lab/#mcp)
 - **The interesting part:** no library runs in your browser. The WebGL 2 engine behind the hall is mine and arrives in under 20 KB. Questions are answered on your own machine by a language model of 1.8 MB. You can [take a live frame apart](https://crestrondude.github.io/portfolio/this-site/) and see each step.
-- **Stack:** TypeScript, WebGL 2, GLSL, Node.js, Playwright
+- **Stack:** TypeScript, WebGL 2, GLSL, Node.js, Model Context Protocol, Playwright
 
 ## Motion studio
 

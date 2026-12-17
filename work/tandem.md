@@ -49,6 +49,8 @@ AI writes code quickly. The hard part is knowing the code does what was asked.
 
 **Getting more from a small model.** A small model running on my own PC scored 62% alone on a fixed set of 29 questions. With Tandem's help, the same model scored 93%.
 
+**The newest model that lost.** Two small models from 2026 were faster than the one on my PC, so they took the same questions. They scored 79% and 69%, against 93%. The older model stayed. A new one is a candidate, and the questions decide.
+
 **Films that can't invent a number.** The motion studio renders only approved claims. A number that isn't in the brief stops the render. One brief gives 18 variants in vertical, square and wide.
 
 ## Results
@@ -60,6 +62,7 @@ AI writes code quickly. The hard part is knowing the code does what was asked.
 | 768 | Text elements on its dashboard that pass the contrast audit |
 | 731 | Lessons kept and searchable (November 2026) |
 | 56.7 dB | Match between the motion studio's own frame and its Remotion export |
+| 79% | Best of two newer small models on those same questions, so the older one stayed (17 November 2026) |
 
 ## More screens
 

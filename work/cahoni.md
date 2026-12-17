@@ -1,8 +1,8 @@
-# Cahoni
+# Cahoni AI
 
-Say the job out loud. Cahoni writes the quote.
+Say the job out loud. Cahoni AI writes the quote.
 
-![A finished quote from Cahoni: priced lines grouped by stage, a subtotal, Ontario tax and the total due.](../assets/screens/cahoni/quote.webp)
+![A finished quote from Cahoni AI: priced lines grouped by stage, a subtotal, Ontario tax and the total due.](../assets/screens/cahoni/quote.webp)
 
 <sub>A quote drawn by the product's own document template, with a made-up client and job.</sub>
 
@@ -39,7 +39,7 @@ A contractor prices a job in an email, then types the same numbers again into a 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/drawings/cahoni-dark.svg">
-  <img src="../assets/drawings/cahoni-light.svg" width="960" alt="Signal flow for Cahoni. A described job and a draft from an AI model feed a quote engine that computes totals and tax in code and keeps a private memory. The engine produces documents, takes the client's signature from a portal and sends won jobs to QuickBooks.">
+  <img src="../assets/drawings/cahoni-light.svg" width="960" alt="Signal flow for Cahoni AI. A described job and a draft from an AI model feed a quote engine that computes totals and tax in code and keeps a private memory. The engine produces documents, takes the client's signature from a portal and sends won jobs to QuickBooks.">
 </picture>
 
 1. **The first model to answer.** If a provider fails in the middle of a quote, the next one in line takes over: Claude, then GPT-4o, then Grok.
@@ -50,7 +50,7 @@ A contractor prices a job in an email, then types the same numbers again into a 
 
 ## Hard parts
 
-**Numbers a model must not touch.** Language models are confident and bad at sums. The model writes the lines, and code does the arithmetic and the tax. Even the total that Cahoni speaks aloud is handed to it by the server.
+**Numbers a model must not touch.** Language models are confident and bad at sums. The model writes the lines, and code does the arithmetic and the tax. Even the total that Cahoni AI speaks aloud is handed to it by the server.
 
 **Voice that works on a phone.** Mobile browsers block sound until you tap, and they fight over the microphone. Sound is switched on inside the first tap, and the microphone reopens only after speech has truly finished. It took testing on real phones to find the right order.
 

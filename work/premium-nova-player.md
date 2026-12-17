@@ -37,6 +37,16 @@ People with their own playlists end up with players that are slow on a Fire TV s
 | Roku | BrightScript, SceneGraph, Roku Pay | Runs on a real Roku, not public yet |
 | Windows PCs | C#, .NET 10, WinUI 3, Windows App SDK, FFmpeg, Microsoft Store purchases | Built and tested, not public yet |
 
+## On Vega OS
+
+Vega OS is Amazon's own system for its newest Fire TV sticks, and Android apps don't run on it. So the player, which began as an Android app, was rebuilt with the Vega SDK and React Native. Amazon released version 2.0 of the SDK on 29 October 2026. The player was in its store 22 days later.
+
+The Fire OS version came out of the same source. The guide, the search, the settings and the rules are shared, and each system brings its own video, store and remote underneath. [More about building for Vega OS](https://crestrondude.github.io/portfolio/vega-os/)
+
+![The TV guide on a Fire TV stick with Vega OS: four channels, what is on now and next, and a live preview.](../assets/screens/premium-nova-player/vega-os-guide.webp)
+
+<sub>The guide, captured on a Fire TV stick with Vega OS. The sample channels play Blender Foundation films.</sub>
+
 ## How it fits together
 
 <picture>
@@ -78,8 +88,16 @@ People with their own playlists end up with players that are slow on a Fire TV s
 | 94 of 94 | Windows input checks with injected mouse, touch and pen (14 December 2026) |
 | 13 of 13 | Tests in Microsoft's app certification kit (14 December 2026) |
 | 77 of 83 | Fire OS devices on Amazon's list supported |
+| 9 days | From the first line of the Vega OS version to Amazon's store (11 to 20 November 2026) |
+| 1,087 | Automated tests for the Vega OS version alone (13 December 2026) |
+| 1.0 to 2.2 s | To a full-screen live picture on a stick with Vega OS, three channels in a row (27 November 2026) |
+| 124 of 167 | Source files of the Vega OS version that the Fire OS version uses unchanged (16 December 2026) |
 
 ## More screens
+
+![Live TV on a Fire TV stick with Vega OS: a list of channels with a rocket launch playing beside it.](../assets/screens/premium-nova-player/vega-os-live.webp)
+
+<sub>Live TV on a Fire TV stick with Vega OS.</sub>
 
 ![The TV guide on Android TV: a grid of channels and programmes with a live preview.](../assets/screens/premium-nova-player/android-tv-guide.webp)
 

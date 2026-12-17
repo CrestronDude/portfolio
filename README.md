@@ -15,9 +15,54 @@ I'm CrestronDude, a full-stack and AI developer in Ontario, Canada. I started ou
 
 **[Walk through the hall](https://crestrondude.github.io/portfolio/)** to see the work running, break it and watch it recover, or [watch the film](https://crestrondude.github.io/portfolio/film/) in 43 seconds. Or read on here: every project has its own page, with the architecture, the results and the bugs that taught me something.
 
-**Open for projects:** [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) for Roku, Vega OS and Fire TV, [web](https://crestrondude.github.io/portfolio/services/web-and-saas/) and [AI](https://crestrondude.github.io/portfolio/services/ai-agents/) work, [Crestron, Q-SYS, AMX and Microsoft 365](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/). [Sketch yours](https://crestrondude.github.io/portfolio/start/) and the site draws the system while you choose, or write to [admin@intelligentai.services](mailto:admin@intelligentai.services).
+**Open for projects:** apps for [Amazon's new Vega OS](https://crestrondude.github.io/portfolio/vega-os/), [AI for the product you already have](https://crestrondude.github.io/portfolio/ai/), [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) for Roku, Fire TV and Android TV, [web](https://crestrondude.github.io/portfolio/services/web-and-saas/) and [AI](https://crestrondude.github.io/portfolio/services/ai-agents/) work, [Crestron, Q-SYS, AMX and Microsoft 365](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/). [Sketch yours](https://crestrondude.github.io/portfolio/start/) and the site draws the system while you choose, or write to [admin@intelligentai.services](mailto:admin@intelligentai.services).
 
 There is also a page for [developers](https://crestrondude.github.io/portfolio/developers/), with the wiring and the tests, and one for [investors](https://crestrondude.github.io/portfolio/investors/), with the state of every product.
+
+Or let your own assistant read it all. This gives Claude Code [an MCP server in one file](https://crestrondude.github.io/portfolio/lab/#mcp), and every answer comes with its address:
+
+```sh
+curl -O https://crestrondude.github.io/portfolio/mcp.mjs
+claude mcp add crestrondude -- node "$PWD/mcp.mjs"
+```
+
+## Apps for Amazon's Vega OS
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/vega-os/"><img src="assets/screens/premium-nova-player/vega-os-guide.webp" alt="The TV guide of PREMIUM NOVA PLAYER on a Fire TV stick with Vega OS"></a>
+    </td>
+    <td width="50%" valign="top">
+      Amazon's newest Fire TV sticks run Vega OS, a system of their own, and Android apps don't run on it. I build for it with the Vega SDK 2.0 and React Native, and test on real sticks.
+      <ul>
+        <li><b>In the store.</b> My TV player was on the Amazon Appstore 9 days after the first line of its Vega OS version, and 22 days after Amazon released version 2.0 of the SDK.</li>
+        <li><b>On the wall.</b> My signage player comes back by itself 10 seconds after a crash.</li>
+        <li><b>In the house.</b> A working prototype runs lights, locks and cameras from the remote.</li>
+      </ul>
+      <a href="https://crestrondude.github.io/portfolio/vega-os/">What Vega OS needs, and how an app gets there</a>
+    </td>
+  </tr>
+</table>
+
+## AI for the product you already have
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/ai/"><img src="assets/cards/ai.webp" alt="A stock program in the style of the nineties on a lit screen. Above it a question, Do we have any HDMI cables left?, and at its prompt the code that answers it, 1 2040"></a>
+    </td>
+    <td width="50%" valign="top">
+      It can be a new web app, or a program from the nineties that nobody dares to touch. I put today's models beside it, such as Claude Opus 5.5 and Grok 4.7, and what works stays as it is.
+      <ul>
+        <li><b>No API?</b> An agent works in the screens, one step at a time, and stops for a person before anything risky.</li>
+        <li><b>No cloud?</b> A smaller model runs on your own machine, if it passes a test on your own examples.</li>
+        <li><b>A newer model?</b> The same examples run on it first. In my own tools two newer ones scored lower, so the older one stayed.</li>
+      </ul>
+      <a href="https://crestrondude.github.io/portfolio/ai/">Talk to an old stock program that understands you now</a>
+    </td>
+  </tr>
+</table>
 
 ## Work
 
@@ -38,7 +83,7 @@ There is also a page for [developers](https://crestrondude.github.io/portfolio/d
     <td width="50%" valign="top">
       <a href="work/premium-nova-player.md"><img src="assets/cards/premium-nova-player.webp" alt="The home screen of PREMIUM NOVA PLAYER"></a>
       <h3><a href="work/premium-nova-player.md">PREMIUM NOVA PLAYER</a></h3>
-      A TV player for the playlists you already have. On the Amazon Appstore, built for five kinds of device.
+      A TV player for the playlists you already have. On the Amazon Appstore for Vega OS and Fire OS.
     </td>
     <td width="50%" valign="top">
       <a href="work/ai-digital-humans.md"><img src="assets/cards/ai-digital-humans.webp" alt="The review queue of AI Digital Humans"></a>
@@ -48,9 +93,9 @@ There is also a page for [developers](https://crestrondude.github.io/portfolio/d
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/cahoni.md"><img src="assets/cards/cahoni.webp" alt="A finished quote from Cahoni"></a>
-      <h3><a href="work/cahoni.md">Cahoni</a></h3>
-      Say the job out loud. Cahoni writes the quote. Live on the web, Windows and macOS.
+      <a href="work/cahoni.md"><img src="assets/cards/cahoni.webp" alt="A finished quote from Cahoni AI"></a>
+      <h3><a href="work/cahoni.md">Cahoni AI</a></h3>
+      Say the job out loud. Cahoni AI writes the quote. Live on the web, Windows and macOS.
     </td>
     <td width="50%" valign="top">
       <a href="work/in-car-home-alarm.md"><img src="assets/cards/in-car-home-alarm.webp" alt="The in-car home alarm app on three phones"></a>
@@ -62,7 +107,7 @@ There is also a page for [developers](https://crestrondude.github.io/portfolio/d
     <td width="50%" valign="top">
       <a href="work/smart-home-hub.md"><img src="assets/cards/smart-home-hub.webp" alt="A room page of Smart Home Hub on a TV"></a>
       <h3><a href="work/smart-home-hub.md">Smart Home Hub</a></h3>
-      A whole-house control panel on your Fire TV, with an Alexa skill on AWS. Working prototype.
+      A whole-house control panel for Fire TV sticks with Vega OS, and an Alexa skill on AWS. Working prototype.
     </td>
     <td width="50%" valign="top">
       <a href="work/live-media-server.md"><img src="assets/cards/live-media-server.webp" alt="Signal checks in the live media server"></a>
@@ -88,7 +133,8 @@ There is also a page for [developers](https://crestrondude.github.io/portfolio/d
 
 | You need | I have already built |
 |---|---|
-| A TV app | [One player](work/premium-nova-player.md) across Vega OS, Fire OS, Android TV and Roku |
+| An app for Amazon's Vega OS | [A player](work/premium-nova-player.md#on-vega-os) that was in Amazon's store nine days after its first line |
+| A TV app for the other systems | [The same player](work/premium-nova-player.md) on Fire OS, Android TV and Roku |
 | An AI feature people can trust at work | [Digital workers](work/ai-digital-humans.md) that wait for a person before a refund, and [quotes by voice](work/cahoni.md) where code does the sums |
 | A SaaS product, from sign-up to billing | [DealerSign](work/dealersign.md), with every customer's data kept apart inside the database |
 | Rooms, screens or devices watched from one place | [Atlas](work/atlas.md), from the agent in the room to the board on the wall |
@@ -114,7 +160,7 @@ Read more about [how I work](HOW-I-WORK.md), step by step.
 
 - **[`work/`](work)** holds the case studies.
 - **[`assets/`](assets)** holds real product screens and the signal-flow drawings. The screens use sample data.
-- **[`samples/`](samples)** holds two small parts of the site with their tests, so you can see how the code looks.
+- **[`samples/`](samples)** holds three small parts of the site with their tests, so you can see how the code looks.
 
 The products' source code is private, and so is the engine behind the site. [One live frame, taken apart](https://crestrondude.github.io/portfolio/this-site/) shows how the engine works, and I'm happy to walk you through any of the designs on a call.
 

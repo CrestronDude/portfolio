@@ -6,8 +6,8 @@ A whole-house control panel on your Fire TV, with Alexa.
 
 <sub>Rendered from the app code at Fire TV size, with the built-in demo home.</sub>
 
-- **Status:** working prototype, not in a store. Its AWS cloud is deployed, and Amazon's automated skill validation passed on 13 November 2026.
-- **My part:** product, spec, architecture, directing the build, testing on a Fire TV stick
+- **Status:** working prototype on Vega OS, not in a store. Its AWS cloud is deployed, and Amazon's automated skill validation passed on 13 November 2026.
+- **My part:** product, spec, architecture, directing the build, testing on a Fire TV stick with Vega OS
 - **Stack:** React Native 0.83 for Vega OS, TypeScript, Home Assistant, AWS Lambda, API Gateway, DynamoDB, Alexa Smart Home API v3
 
 ## The problem
@@ -51,7 +51,7 @@ Whole-house control usually means a touch panel on the wall. Most rooms already 
 
 **Letting Alexa into a home with no open ports.** The TV holds one outbound link to a small AWS service. The cloud can answer "what devices are there" from the last saved layout, and the device itself keeps the list of what may be asked for.
 
-**A link that died at every restart.** The TV's JavaScript engine lacks a text function that every browser has. Encryption failed quietly, no secret was saved, and each start registered a new home. The dependency is gone, and the test runs with that function removed.
+**A link that died at every restart.** The JavaScript engine on Vega OS lacks a text function that every browser has. Encryption failed quietly, no secret was saved, and each start registered a new home. The dependency is gone, and the test runs with that function removed.
 
 **A lock that reported itself open.** While a lock was turning, a half-finished state told Alexa the opposite of the truth. Only settled states are reported now. The test turns a lock both ways and jams it.
 
@@ -65,7 +65,8 @@ Whole-house control usually means a touch panel on the wall. Most rooms already 
 
 | SDK or service | What it does here |
 |---|---|
-| React Native for Vega OS | The TV app |
+| Vega SDK 2.0, React Native for Vega | The TV app |
+| SVG and vector icons for Vega | Dials, keypads and room pages |
 | Home Assistant WebSocket and REST APIs | Live states, commands and device pairing |
 | Alexa Smart Home API v3 | Voice control and state reports |
 | Alexa custom skill | Questions about the house |

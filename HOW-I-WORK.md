@@ -40,7 +40,7 @@ The system that runs this is called [Tandem](work/tandem.md). No model signs off
 ## Questions people ask
 
 **Can I see the source code of these products?**
-No, the products are private, and so is the code behind this portfolio. Two small parts of it are public with their tests, in [`samples/`](samples). I can also walk you through a product's design on a call.
+No, the products are private, and so is the code behind this portfolio. Three small parts of it are public with their tests, in [`samples/`](samples). I can also walk you through a product's design on a call.
 
 **Why are some things unnamed?**
 One client's name is left out on purpose, and one app keeps its name back until launch.

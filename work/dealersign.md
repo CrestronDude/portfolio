@@ -55,7 +55,7 @@ Screens in a showroom or a dining room show last month's prices, because changin
 
 **A screen that must never go dark.** Vega OS blanks a screen it thinks is idle after five minutes, and a sign looks idle. The platform has no call to prevent it, so I timed four approaches on a real stick and kept the one that held.
 
-**An app that cannot relaunch itself.** The platform refuses to let an app bring itself back to the front. I built the on-device version, measured it being refused, and moved recovery outside the app. The sign now returns 10 seconds after a crash and 45 seconds after a reboot.
+**An app that cannot relaunch itself.** Vega OS doesn't let an app bring itself back to the front. I built the on-device version, measured it being refused, and moved recovery outside the app. The sign now returns 10 seconds after a crash and 45 seconds after a reboot.
 
 **Black video on one brand of stick.** The video was playing the whole time. The app's own drawing layer was covering it, which only showed up by debugging remotely on the device.
 
@@ -71,7 +71,7 @@ Screens in a showroom or a dining room show last month's prices, because changin
 
 | Result | What it measures |
 |---|---|
-| 10 s | For the sign to return after a crash on a Fire TV stick (7 November 2026) |
+| 10 s | For the sign to return after a crash on a Fire TV stick with Vega OS (7 November 2026) |
 | 1,607 | Automated tests (22 November 2026), including 711 backend tests on a real PostgreSQL |
 | 31 of 31 | CI checks passing (20 November 2026) |
 | Same day | From the first commit to a production deployment (12 October 2026) |
@@ -109,3 +109,7 @@ The dealership, restaurant and gym are made up.
 ![A gym class schedule.](../assets/screens/dealersign/classes.webp)
 
 <sub>A gym class schedule, rendered by the player.</sub>
+
+![A slide about setting up from the web, with the Toronto weather beside it.](../assets/screens/dealersign/vega-os-stick.webp)
+
+<sub>The player on a Fire TV stick with Vega OS, captured on the stick.</sub>
