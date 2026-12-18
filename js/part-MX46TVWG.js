@@ -1,0 +1,1 @@
+import{c as n}from"./part-RCBCLDTC.js";function i(r,s){let o=new Set(n(s)),t=document.createDocumentFragment();for(let e of r.split(/([A-Za-z0-9]+)/))e&&o.size&&n(e).some(m=>o.has(m))?t.append(Object.assign(document.createElement("mark"),{textContent:e})):t.append(e);return t}export{i as a};

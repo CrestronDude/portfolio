@@ -1,0 +1,141 @@
+# CrestronDude
+
+> Full-stack and AI developer in Ontario, Canada, open for projects. Builds apps for Amazon's Vega OS with the Vega SDK, with one live on the Amazon Appstore, and for Fire OS, Android TV and Roku. Puts current AI models into products that already exist, new or legacy. Also phone and car apps, AI agents, cloud backends, and meeting-room and AV control software (Crestron, Q-SYS, AMX, Microsoft 365). Works with AI agents and owns the architecture, review, hardware tests and releases.
+
+Contact: admin@intelligentai.services
+
+## Work
+- [Atlas](https://github.com/CrestronDude/portfolio/blob/main/work/atlas.md): Every meeting room watched, repaired and ready before the call. In production at a global food company. 20 s: From unplugging a real camera to Critical on the board (pilot room, 13 October 2026).
+- [DealerSign](https://github.com/CrestronDude/portfolio/blob/main/work/dealersign.md): Signage that updates itself, on the TVs you already own. Live, for 16 kinds of business. 10 s: For the sign to return after a crash on a Fire TV stick with Vega OS (7 November 2026).
+- [PREMIUM NOVA PLAYER](https://github.com/CrestronDude/portfolio/blob/main/work/premium-nova-player.md): A TV player for the playlists you already have. On the Amazon Appstore for Vega OS and Fire OS. 1.9 s: To start a live channel on a Fire TV Stick 4K Max, down from 7.4 s (14 November 2026).
+- [AI Digital Humans](https://github.com/CrestronDude/portfolio/blob/main/work/ai-digital-humans.md): Digital workers that use the software your team already uses. Live, with a person approving every risky step. 1.13 s: Median time for one step of a live job, down from 1.79 s (11 September 2026).
+- [Cahoni AI](https://github.com/CrestronDude/portfolio/blob/main/work/cahoni.md): Say the job out loud. Cahoni AI writes the quote. Live on the web, Windows and macOS. 5: Document formats made from one stored quote.
+- [In-car home alarm app](https://github.com/CrestronDude/portfolio/blob/main/work/in-car-home-alarm.md): Your home's alarm on the car screen, through CarPlay and Android Auto. In development. 11 of 11: Steps from a signed event to the car screen to a disarm, in simulation (3 December 2026).
+- [Smart Home Hub](https://github.com/CrestronDude/portfolio/blob/main/work/smart-home-hub.md): A whole-house control panel for Fire TV sticks with Vega OS, and an Alexa skill on AWS. Working prototype. 2 days: From a written brief to a deployed cloud and a validated skill (12 to 13 November 2026).
+- [Live media server](https://github.com/CrestronDude/portfolio/blob/main/work/live-media-server.md): A live video engine in Go that keeps one steady timeline. Internal project. 0: Gaps or overlaps longer than 0.25 s across 35 recorded segments in the lab.
+- [Tandem](https://github.com/CrestronDude/portfolio/blob/main/work/tandem.md): My AI engineering team, and how it checks itself. In daily use. 93%: Score for a small local model with Tandem on 29 questions, against 62% alone (1 November 2026).
+- [More work](https://github.com/CrestronDude/portfolio/blob/main/work/more.md): App store rejection fixes, product films, event screens, client sites, prototypes and this portfolio.
+
+## Pages
+- [The film](https://crestrondude.github.io/portfolio/film/): The whole hall in 43 seconds, to watch and to share
+- [All the work](https://crestrondude.github.io/portfolio/#work): Ten projects in one list, each with its result
+- [What I take on](https://crestrondude.github.io/portfolio/services/): Six kinds of work, for Canada and the United States
+- [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/): Fire TV on Vega OS and Fire OS, Roku, Android TV and Google TV
+- [AI agents and assistants](https://crestrondude.github.io/portfolio/services/ai-agents/): Agents with approvals, voice assistants, and documents whose sums are right
+- [AV control and meeting rooms](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/): Crestron, Q-SYS, AMX and RTI, and Microsoft Teams Rooms that repair themselves
+- [Web apps and SaaS](https://crestrondude.github.io/portfolio/services/web-and-saas/): Dashboards, portals, APIs and billing in Next.js, NestJS and PostgreSQL
+- [Phone, car and desktop apps](https://crestrondude.github.io/portfolio/services/phone-car-desktop/): iPhone, Android, CarPlay, Android Auto, Windows and macOS
+- [Live video and signage](https://crestrondude.github.io/portfolio/services/live-video-and-signage/): Streaming engines in Go, and signs that run on the TVs a business already owns
+- [Apps for Amazon's Vega OS](https://crestrondude.github.io/portfolio/vega-os/): New apps, and moves from Android and Fire OS
+- [AI in products you already have](https://crestrondude.github.io/portfolio/ai/): Talk to an old program, then see what goes into yours
+- [For developers](https://crestrondude.github.io/portfolio/developers/): The wiring, the decisions and the tests
+- [For investors](https://crestrondude.github.io/portfolio/investors/): Ten products, their state and what is still open
+- [Capabilities](https://crestrondude.github.io/portfolio/capabilities/): Every SDK, with where I used it
+- [Hard bugs](https://crestrondude.github.io/portfolio/bugs/): What went wrong, and what stops it coming back
+- [The lab](https://crestrondude.github.io/portfolio/lab/): A TV, a log, a terminal, a question box and an MCP server
+- [How I work](https://crestrondude.github.io/portfolio/how-i-work/): The steps, and who does what
+- [Start a project](https://crestrondude.github.io/portfolio/start/): Sketch it here and send it to me
+- [CV](https://crestrondude.github.io/portfolio/cv/): One page, made for printing
+- [How this site works](https://crestrondude.github.io/portfolio/this-site/): One live frame of the hall, taken apart
+- [Everything as data](https://crestrondude.github.io/portfolio/portfolio.json): projects, results and skills as JSON
+- [MCP server](https://crestrondude.github.io/portfolio/mcp.mjs): lets an assistant search all of this, read a project and sketch a new one. Add it to Claude Code with `curl -O https://crestrondude.github.io/portfolio/mcp.mjs && claude mcp add crestrondude -- node "$PWD/mcp.mjs"`
+
+## Questions clients ask
+- Will my Android app run on Vega OS? No. Vega OS isn't Android, so it needs an app of its own. What you already have still counts: the server, the accounts, the design and the test cases.
+- Have you shipped an app on Vega OS? Yes. PREMIUM NOVA PLAYER is live on the Amazon Appstore, for Vega OS and for Fire OS. DealerSign and Smart Home Hub are tested on Vega sticks and aren't in the store.
+- Can I drop the Fire OS version? Not yet. Amazon says it will keep launching devices on Fire OS, so for now most apps need both. My player ships both from one shared core.
+- How long does a move take? My own player took nine days from the first line to the store. It was my app, my design and my server, so call that the best case. I look at yours first and give you a date after that.
+- Is the Vega SDK ready for real products? Yes. Version 2.0 has been out for everyone since 29 October 2026. Amazon promises stable interfaces between the big releases, which come once a year.
+- Do you test on real Vega OS sticks? Yes, on the stick and not only in the simulator: the remote, the video, the memory, and what happens after a crash or a restart.
+- Can the same app also reach Roku? Not with the same code, because Roku doesn't run JavaScript apps. It gets a native app of its own, checked against the same test cases.
+- Does our product have to be rewritten? No. The AI gets a small service of its own beside it. If you switch that off, your product works as it did before.
+- Have you put AI into real products? Yes. AI Digital Humans works inside the web tools a team already pays for. Cahoni AI turns a spoken job into a quote. DealerSign drafts its slides from a chat. All three are live.
+- What if our old system has no API? Then the AI uses what a person uses: its screens, its exports or its database. An agent can work in the screens one step at a time and keep a picture of each.
+- Can ChatGPT or Claude use our product? Yes, through an MCP server: a small program beside your product that says what an assistant may look up or change. You decide what is on that list. Anything risky asks a person first.
+- Which AI model will you use? The one that does best on your own examples. I run them through several models and show you the answers, the time and the price. After that the model is a setting.
+- What happens when a newer model comes out? The same examples run on it. If it does better, you switch. I have also kept an older model, because two newer ones scored lower.
+- Does our data leave the building? Only what the job needs, and only to the provider you picked. If nothing may leave, a model on your own server does the work, as long as it passes your examples.
+- What does the AI cost to run? You pay the provider for what is used, on an account of your own. I set a limit for each day, so a busy week or a bug can't run up the bill.
+- What if the AI is down or gets it wrong? The next model in line takes over, and your product still works without any of them. Code checks what comes back, and anything that changes your data waits for a person.
+- How many TVs can one app reach? One shared core covers Vega OS, Fire OS and Android TV. Roku needs an app of its own, because it doesn't run JavaScript. Mine is checked against the same test cases as the others.
+- Do you deal with the store? Yes: the listing, the billing and the review. PREMIUM NOVA PLAYER went through Amazon's review for both Fire TV systems, and its updates go out from a script.
+- Will it run on an old stick? That is where I start. The weakest device your customers own decides the design, and I test on real ones.
+- Do you supply channels? No. You bring the content and the right to show it, and I build the app around it.
+- Can it spend money by itself? No. Refunds and other risky steps wait until a person approves or denies them, and the log says who decided.
+- Which model do you use? Whichever fits the step. Claude, GPT-4o and Grok sit behind one interface, and small local models do the private or cheap work.
+- Do you build MCP servers? Yes. The one for this portfolio is public: your own assistant can search my work with it. For your product it would offer exactly the steps you allow.
+- How do you know it works? Each requirement gets a command that proves it. AI Digital Humans has 34 suites that run against the live deployment.
+- What if it says it's done and it isn't? That happens, so nobody takes its word for it. The work ends when the checks pass.
+- Which control systems do you program? Crestron, Q-SYS, AMX and RTI, in homes, offices and boats.
+- Could it interrupt a meeting? Anything that would disturb people waits until the room is idle. Of the 22 actions Atlas can take in a room, 8 are held back that way.
+- Do we have to replace our equipment? No. It talks to what is already in the room, in each maker's own protocol.
+- Where does the data go? Each room reports to a server that you host, on your own network.
+- Who may press the big buttons? You decide, by role and by site. The big actions need two people: one asks and another approves.
+- How do you keep customers' data apart? Inside the database. With row-level security, a query that has no customer attached returns nothing, so a forgotten filter can't leak.
+- How soon can we see something? Early. DealerSign went from its first commit to a production deployment on the same day. You get a working version while it is still easy to change.
+- What do we have at the end? A running product, with stores, domains and billing set up, and a clear way to keep it running.
+- Have you released a CarPlay app? Not yet. The alarm app runs on simulators and emulators. The whole way from a signed event to the car screen and back to a disarm is tested there.
+- Native, or one codebase for all? Shared where it saves work, native where people would notice. My TV player shares one core across three systems and has its own apps for Roku and Windows.
+- What do you test on? Emulators first: the alarm app runs on nine Android devices in the test lab. Then the real thing, on phones, TVs and sticks.
+- What do viewers see when the source dies? The engine joins the spare on the same timeline, so the player never restarts. Without a spare, a slate says what happened.
+- Does a sign need the internet? Only for changes. It plays from files on the device, so a dropped connection never shows on the wall.
+- Which screens does it run on? Fire TV and any browser are proven. Raspberry Pi is tested. Samsung, LG and BrightSign use the same web player and haven't run on the hardware yet.
+
+## Hard bugs
+- [Repairing a room without interrupting a call](https://crestrondude.github.io/portfolio/bugs/#repairing-a-room-without-interrupting-a-call): Atlas
+- [Telling people what matters first](https://crestrondude.github.io/portfolio/bugs/#telling-people-what-matters-first): Atlas
+- [Judging a call from inside the room](https://crestrondude.github.io/portfolio/bugs/#judging-a-call-from-inside-the-room): Atlas
+- [Talking to many makers at once](https://crestrondude.github.io/portfolio/bugs/#talking-to-many-makers-at-once): Atlas
+- [Shipping 73 versions in 30 days to rooms in daily use](https://crestrondude.github.io/portfolio/bugs/#shipping-73-versions-in-30-days-to-rooms-in-daily-use): Atlas
+- [A screen that must never go dark](https://crestrondude.github.io/portfolio/bugs/#a-screen-that-must-never-go-dark): DealerSign
+- [An app that cannot relaunch itself](https://crestrondude.github.io/portfolio/bugs/#an-app-that-cannot-relaunch-itself): DealerSign
+- [Black video on one brand of stick](https://crestrondude.github.io/portfolio/bugs/#black-video-on-one-brand-of-stick): DealerSign
+- [Updates that never arrived](https://crestrondude.github.io/portfolio/bugs/#updates-that-never-arrived): DealerSign
+- [Keeping businesses apart](https://crestrondude.github.io/portfolio/bugs/#keeping-businesses-apart): DealerSign
+- [Text that fits every zone](https://crestrondude.github.io/portfolio/bugs/#text-that-fits-every-zone): DealerSign
+- [A CI pipeline that had been red for a month](https://crestrondude.github.io/portfolio/bugs/#a-ci-pipeline-that-had-been-red-for-a-month): DealerSign
+- [One codebase on two unrelated React Native runtimes](https://crestrondude.github.io/portfolio/bugs/#one-codebase-on-two-unrelated-react-native-runtimes): PREMIUM NOVA PLAYER
+- [A guide of more than 100,000 programmes in a 128 MB heap](https://crestrondude.github.io/portfolio/bugs/#a-guide-of-more-than-100000-programmes-in-a-128-mb-heap): PREMIUM NOVA PLAYER
+- [A remote that felt sticky](https://crestrondude.github.io/portfolio/bugs/#a-remote-that-felt-sticky): PREMIUM NOVA PLAYER
+- [Live streams that end politely](https://crestrondude.github.io/portfolio/bugs/#live-streams-that-end-politely): PREMIUM NOVA PLAYER
+- [An operating system update that changed the rules](https://crestrondude.github.io/portfolio/bugs/#an-operating-system-update-that-changed-the-rules): PREMIUM NOVA PLAYER
+- [Errors that tell the truth](https://crestrondude.github.io/portfolio/bugs/#errors-that-tell-the-truth): PREMIUM NOVA PLAYER
+- [Roku models with 512 MB of memory](https://crestrondude.github.io/portfolio/bugs/#roku-models-with-512-mb-of-memory): PREMIUM NOVA PLAYER
+- [A Windows app that crashed as it closed](https://crestrondude.github.io/portfolio/bugs/#a-windows-app-that-crashed-as-it-closed): PREMIUM NOVA PLAYER
+- [Letting a model act without letting it decide](https://crestrondude.github.io/portfolio/bugs/#letting-a-model-act-without-letting-it-decide): AI Digital Humans
+- [Proof that doesn't rely on trust](https://crestrondude.github.io/portfolio/bugs/#proof-that-doesnt-rely-on-trust): AI Digital Humans
+- [A real browser inside a serverless function](https://crestrondude.github.io/portfolio/bugs/#a-real-browser-inside-a-serverless-function): AI Digital Humans
+- [Finishing when the model is down](https://crestrondude.github.io/portfolio/bugs/#finishing-when-the-model-is-down): AI Digital Humans
+- [Pages that try to steer the worker](https://crestrondude.github.io/portfolio/bugs/#pages-that-try-to-steer-the-worker): AI Digital Humans
+- [Fast enough to watch](https://crestrondude.github.io/portfolio/bugs/#fast-enough-to-watch): AI Digital Humans
+- [Numbers a model must not touch](https://crestrondude.github.io/portfolio/bugs/#numbers-a-model-must-not-touch): Cahoni AI
+- [Voice that works on a phone](https://crestrondude.github.io/portfolio/bugs/#voice-that-works-on-a-phone): Cahoni AI
+- [Editing a quote without rewriting it](https://crestrondude.github.io/portfolio/bugs/#editing-a-quote-without-rewriting-it): Cahoni AI
+- [Memory that forgot](https://crestrondude.github.io/portfolio/bugs/#memory-that-forgot): Cahoni AI
+- [A provider outage in the middle of a sentence](https://crestrondude.github.io/portfolio/bugs/#a-provider-outage-in-the-middle-of-a-sentence): Cahoni AI
+- [An alarm that was saved but never sent](https://crestrondude.github.io/portfolio/bugs/#an-alarm-that-was-saved-but-never-sent): In-car home alarm app
+- [Redis failing in every way production sees](https://crestrondude.github.io/portfolio/bugs/#redis-failing-in-every-way-production-sees): In-car home alarm app
+- [Clocks that disagree](https://crestrondude.github.io/portfolio/bugs/#clocks-that-disagree): In-car home alarm app
+- [An interface you are not allowed to draw](https://crestrondude.github.io/portfolio/bugs/#an-interface-you-are-not-allowed-to-draw): In-car home alarm app
+- [Three codebases, one API](https://crestrondude.github.io/portfolio/bugs/#three-codebases-one-api): In-car home alarm app
+- [A late answer that undid a tap](https://crestrondude.github.io/portfolio/bugs/#a-late-answer-that-undid-a-tap): In-car home alarm app
+- [Text at 200%](https://crestrondude.github.io/portfolio/bugs/#text-at-200): In-car home alarm app
+- [A phone lab in CI](https://crestrondude.github.io/portfolio/bugs/#a-phone-lab-in-ci): In-car home alarm app
+- [Letting Alexa into a home with no open ports](https://crestrondude.github.io/portfolio/bugs/#letting-alexa-into-a-home-with-no-open-ports): Smart Home Hub
+- [A link that died at every restart](https://crestrondude.github.io/portfolio/bugs/#a-link-that-died-at-every-restart): Smart Home Hub
+- [A lock that reported itself open](https://crestrondude.github.io/portfolio/bugs/#a-lock-that-reported-itself-open): Smart Home Hub
+- [Instant controls that can be wrong](https://crestrondude.github.io/portfolio/bugs/#instant-controls-that-can-be-wrong): Smart Home Hub
+- [A demo that can't lie](https://crestrondude.github.io/portfolio/bugs/#a-demo-that-cant-lie): Smart Home Hub
+- [Messages Amazon will accept](https://crestrondude.github.io/portfolio/bugs/#messages-amazon-will-accept): Smart Home Hub
+- [Switching sources without a freeze](https://crestrondude.github.io/portfolio/bugs/#switching-sources-without-a-freeze): Live media server
+- [One writer, many viewers](https://crestrondude.github.io/portfolio/bugs/#one-writer-many-viewers): Live media server
+- [Recording sources that arrive in bursts](https://crestrondude.github.io/portfolio/bugs/#recording-sources-that-arrive-in-bursts): Live media server
+- [Damage that stays quiet](https://crestrondude.github.io/portfolio/bugs/#damage-that-stays-quiet): Live media server
+- [Two leaders at once](https://crestrondude.github.io/portfolio/bugs/#two-leaders-at-once): Live media server
+- [Moving a rule engine from SQL to Go](https://crestrondude.github.io/portfolio/bugs/#moving-a-rule-engine-from-sql-to-go): Live media server
+- [Agents that say "done" too soon](https://crestrondude.github.io/portfolio/bugs/#agents-that-say-done-too-soon): Tandem
+- [Two models that agree with each other](https://crestrondude.github.io/portfolio/bugs/#two-models-that-agree-with-each-other): Tandem
+- [Running code a model wrote](https://crestrondude.github.io/portfolio/bugs/#running-code-a-model-wrote): Tandem
+- [Getting more from a small model](https://crestrondude.github.io/portfolio/bugs/#getting-more-from-a-small-model): Tandem
+- [The newest model that lost](https://crestrondude.github.io/portfolio/bugs/#the-newest-model-that-lost): Tandem
+- [Films that can't invent a number](https://crestrondude.github.io/portfolio/bugs/#films-that-cant-invent-a-number): Tandem

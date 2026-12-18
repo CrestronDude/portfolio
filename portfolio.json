@@ -1,0 +1,1158 @@
+{
+  "name": "CrestronDude",
+  "does": "Full-stack, AI and AV development",
+  "where": "Ontario, Canada",
+  "open": "Open for projects",
+  "contact": "admin@intelligentai.services",
+  "site": "https://crestrondude.github.io/portfolio/",
+  "film": {
+    "page": "https://crestrondude.github.io/portfolio/film/",
+    "file": "https://crestrondude.github.io/portfolio/film/walk.mp4",
+    "seconds": 43.5
+  },
+  "mcp": {
+    "file": "https://crestrondude.github.io/portfolio/mcp.mjs",
+    "about": "https://crestrondude.github.io/portfolio/lab/#mcp",
+    "add": "curl -O https://crestrondude.github.io/portfolio/mcp.mjs && claude mcp add crestrondude -- node \"$PWD/mcp.mjs\""
+  },
+  "search": {
+    "format": 1,
+    "passages": "/portfolio/data/passages-8db90a2a39.json",
+    "vectors": "/portfolio/data/meaning-4e8899565e.bin",
+    "model": "/portfolio/data/potion-183fbc4237.bin.gz"
+  },
+  "services": [
+    {
+      "name": "Apps for Amazon's Vega OS",
+      "about": "Amazon's new system for Fire TV sticks: new apps, and moves from Android.",
+      "url": "https://crestrondude.github.io/portfolio/vega-os/"
+    },
+    {
+      "name": "AI in products you already have",
+      "about": "Today's models inside software that runs already, new or old.",
+      "url": "https://crestrondude.github.io/portfolio/ai/"
+    },
+    {
+      "name": "TV and streaming apps",
+      "about": "Fire TV on Vega OS and Fire OS, Roku, Android TV and Google TV.",
+      "url": "https://crestrondude.github.io/portfolio/services/tv-apps/"
+    },
+    {
+      "name": "AI agents and assistants",
+      "about": "Agents with approvals, voice assistants, and documents whose sums are right.",
+      "url": "https://crestrondude.github.io/portfolio/services/ai-agents/"
+    },
+    {
+      "name": "AV control and meeting rooms",
+      "about": "Crestron, Q-SYS, AMX and RTI, and Microsoft Teams Rooms that repair themselves.",
+      "url": "https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/"
+    },
+    {
+      "name": "Web apps and SaaS",
+      "about": "Dashboards, portals, APIs and billing in Next.js, NestJS and PostgreSQL.",
+      "url": "https://crestrondude.github.io/portfolio/services/web-and-saas/"
+    },
+    {
+      "name": "Phone, car and desktop apps",
+      "about": "iPhone, Android, CarPlay, Android Auto, Windows and macOS.",
+      "url": "https://crestrondude.github.io/portfolio/services/phone-car-desktop/"
+    },
+    {
+      "name": "Live video and signage",
+      "about": "Streaming engines in Go, and signs that run on the TVs a business already owns.",
+      "url": "https://crestrondude.github.io/portfolio/services/live-video-and-signage/"
+    }
+  ],
+  "work": [
+    {
+      "name": "Atlas",
+      "about": "Every meeting room watched, repaired and ready before the call. In production at a global food company.",
+      "url": "https://crestrondude.github.io/portfolio/work/atlas/",
+      "facts": {
+        "client": "A global food company, left unnamed here",
+        "status": "In production since October 2026",
+        "my part": "Spec, architecture, directing the build, testing in real rooms, releases and rollout",
+        "stack": "PowerShell, C#, JavaScript, three.js, Power BI, KQL, Windows Server, Microsoft Teams Rooms"
+      },
+      "results": [
+        {
+          "value": "20 s",
+          "what": "From unplugging a real camera to Critical on the board (pilot room, 13 October 2026)"
+        },
+        {
+          "value": "26 s",
+          "what": "From plugging it back in to marked fixed (same test)"
+        },
+        {
+          "value": "512",
+          "what": "Checks passed in the full release gate, with 1 skipped (version 2.17.0, 26 October 2026)"
+        },
+        {
+          "value": "73",
+          "what": "Versions shipped in 30 days (30 September to 29 October 2026)"
+        },
+        {
+          "value": "2%",
+          "what": "CPU for the agent in each room, with about 230 MB of memory and 12 kbps of network"
+        }
+      ]
+    },
+    {
+      "name": "DealerSign",
+      "about": "Signage that updates itself, on the TVs you already own. Live, for 16 kinds of business.",
+      "url": "https://crestrondude.github.io/portfolio/work/dealersign/",
+      "facts": {
+        "status": "Live at workforcex.services. Store releases in progress.",
+        "my part": "Product, spec, architecture, directing the build, testing on real Fire TV sticks, releases",
+        "stack": "Next.js 15, React 19, NestJS 12, Prisma 7, PostgreSQL, Supabase, Vercel, Stripe, Kotlin, React Native for Vega, Python"
+      },
+      "results": [
+        {
+          "value": "10 s",
+          "what": "For the sign to return after a crash on a Fire TV stick with Vega OS (7 November 2026)"
+        },
+        {
+          "value": "1,607",
+          "what": "Automated tests (22 November 2026), including 711 backend tests on a real PostgreSQL"
+        },
+        {
+          "value": "31 of 31",
+          "what": "CI checks passing (20 November 2026)"
+        },
+        {
+          "value": "Same day",
+          "what": "From the first commit to a production deployment (12 October 2026)"
+        },
+        {
+          "value": "0",
+          "what": "Layout errors on real content, down from 1,324, across 530 renders"
+        },
+        {
+          "value": "509",
+          "what": "API routes, over 98 data models and 59 migrations (20 November 2026)"
+        }
+      ]
+    },
+    {
+      "name": "PREMIUM NOVA PLAYER",
+      "about": "A TV player for the playlists you already have. On the Amazon Appstore for Vega OS and Fire OS.",
+      "url": "https://crestrondude.github.io/portfolio/work/premium-nova-player/",
+      "facts": {
+        "status": "On the Amazon Appstore for Fire TV, in a Vega OS version and a Fire OS version. The Windows version is ready for the Microsoft Store. Android TV and Roku versions are built and tested. Those three are not public yet.",
+        "support site": "crestrondude.github.io/nova-player",
+        "my part": "Product, spec, architecture, directing the build, testing on real TVs and sticks, store submissions",
+        "stack": "TypeScript, React Native for Vega, react-native-tvos, Kotlin, Media3, BrightScript, C#, .NET 10, WinUI 3"
+      },
+      "results": [
+        {
+          "value": "1.9 s",
+          "what": "To start a live channel on a Fire TV Stick 4K Max, down from 7.4 s (14 November 2026)"
+        },
+        {
+          "value": "1.8 s",
+          "what": "To full-screen live on a Fire TV 4-Series (13 December 2026)"
+        },
+        {
+          "value": "208 to 50 MB",
+          "what": "Graphics memory on the same TV, before and after (12 December 2026)"
+        },
+        {
+          "value": "2,244",
+          "what": "Automated tests across the four codebases, many of them the same cases ported (December 2026)"
+        },
+        {
+          "value": "94 of 94",
+          "what": "Windows input checks with injected mouse, touch and pen (14 December 2026)"
+        },
+        {
+          "value": "13 of 13",
+          "what": "Required tests in Microsoft's app certification kit, on x64 and ARM64 (17 December 2026)"
+        },
+        {
+          "value": "77 of 83",
+          "what": "Fire OS devices on Amazon's list supported"
+        },
+        {
+          "value": "9 days",
+          "what": "From the first line of the Vega OS version to Amazon's store (11 to 20 November 2026)"
+        },
+        {
+          "value": "1,087",
+          "what": "Automated tests for the Vega OS version alone (13 December 2026)"
+        },
+        {
+          "value": "1.0 to 2.2 s",
+          "what": "To a full-screen live picture on a stick with Vega OS, three channels in a row (27 November 2026)"
+        },
+        {
+          "value": "124 of 167",
+          "what": "Source files of the Vega OS version that the Fire OS version uses unchanged (16 December 2026)"
+        }
+      ]
+    },
+    {
+      "name": "AI Digital Humans",
+      "about": "Digital workers that use the software your team already uses. Live, with a person approving every risky step.",
+      "url": "https://crestrondude.github.io/portfolio/work/ai-digital-humans/",
+      "facts": {
+        "status": "Live in shadow mode: nothing is sent or refunded without a person",
+        "see it": "product site, check a receipt",
+        "my part": "Product, spec, architecture, directing the build, verification, releases",
+        "stack": "TypeScript monorepo, Next.js 15, Supabase, Prisma, Playwright, Chromium, Claude computer use, Grok, Stripe, Vercel"
+      },
+      "results": [
+        {
+          "value": "1.13 s",
+          "what": "Median time for one step of a live job, down from 1.79 s (11 September 2026)"
+        },
+        {
+          "value": "34",
+          "what": "Verification suites that run against the live deployment"
+        },
+        {
+          "value": "55",
+          "what": "Findings from a full audit of the stack, each one fixed"
+        },
+        {
+          "value": "6 of 17",
+          "what": "Skills that run from end to end today"
+        }
+      ]
+    },
+    {
+      "name": "Cahoni AI",
+      "about": "Say the job out loud. Cahoni AI writes the quote. Live on the web, Windows and macOS.",
+      "url": "https://crestrondude.github.io/portfolio/work/cahoni/",
+      "facts": {
+        "status": "Live at intelligentai.services/cahoni, with Windows and macOS apps",
+        "my part": "Product, spec, architecture, directing the build, testing, releases and support",
+        "stack": "Next.js 16, React 19, TypeScript, Supabase, Postgres with pgvector, Stripe, Claude, GPT-4o, Grok, ElevenLabs, Electron"
+      },
+      "results": [
+        {
+          "value": "5",
+          "what": "Document formats made from one stored quote"
+        },
+        {
+          "value": "599",
+          "what": "Commits to the app and the company site it lives in (29 April to 8 December 2026)"
+        },
+        {
+          "value": "115",
+          "what": "API routes in the same codebase (December 2026)"
+        },
+        {
+          "value": "3",
+          "what": "AI providers in the automatic fallback chain"
+        }
+      ]
+    },
+    {
+      "name": "In-car home alarm app",
+      "about": "Your home's alarm on the car screen, through CarPlay and Android Auto. In development.",
+      "url": "https://crestrondude.github.io/portfolio/work/in-car-home-alarm/",
+      "facts": {
+        "status": "In development, not released. Tested on simulators and emulators. The name stays private until launch.",
+        "my part": "Product, spec, architecture, directing the build, test design",
+        "stack": "SwiftUI, CarPlay, Kotlin, Jetpack Compose, Android for Cars, NestJS 12, PostgreSQL 17, Redis 8"
+      },
+      "results": [
+        {
+          "value": "11 of 11",
+          "what": "Steps from a signed event to the car screen to a disarm, in simulation (3 December 2026)"
+        },
+        {
+          "value": "650+",
+          "what": "Automated tests: 253 backend, 190 Android and 199 iOS, plus 12 on Android emulators (6 December 2026)"
+        },
+        {
+          "value": "23 of 23",
+          "what": "Deliberate faults in new code that the tests caught (4 December 2026)"
+        },
+        {
+          "value": "117",
+          "what": "Recorded server responses that both apps must decode"
+        },
+        {
+          "value": "9",
+          "what": "Emulated Android devices in the test lab"
+        }
+      ]
+    },
+    {
+      "name": "Smart Home Hub",
+      "about": "A whole-house control panel for Fire TV sticks with Vega OS, and an Alexa skill on AWS. Working prototype.",
+      "url": "https://crestrondude.github.io/portfolio/work/smart-home-hub/",
+      "facts": {
+        "status": "Working prototype on Vega OS, not in a store. Its AWS cloud is deployed, and Amazon's automated skill validation passed on 13 November 2026.",
+        "my part": "Product, spec, architecture, directing the build, testing on a Fire TV stick with Vega OS",
+        "stack": "React Native 0.83 for Vega OS, TypeScript, Home Assistant, AWS Lambda, API Gateway, DynamoDB, Alexa Smart Home API v3"
+      },
+      "results": [
+        {
+          "value": "2 days",
+          "what": "From a written brief to a deployed cloud and a validated skill (12 to 13 November 2026)"
+        },
+        {
+          "value": "528",
+          "what": "Automated tests in the repository, 419 of them for the app and its cloud (13 November 2026)"
+        },
+        {
+          "value": "17",
+          "what": "Alexa capability interfaces"
+        },
+        {
+          "value": "40",
+          "what": "Devices in the demo home, across 9 rooms"
+        }
+      ]
+    },
+    {
+      "name": "Live media server",
+      "about": "A live video engine in Go that keeps one steady timeline. Internal project.",
+      "url": "https://crestrondude.github.io/portfolio/work/live-media-server/",
+      "facts": {
+        "status": "Internal engineering project, not for sale. This page covers the streaming engine only.",
+        "my part": "Spec, architecture, directing the build, protocol testing",
+        "stack": "Go 1.27, FFmpeg, React 19, TypeScript, SQLite, Prometheus, OpenAPI"
+      },
+      "results": [
+        {
+          "value": "0",
+          "what": "Gaps or overlaps longer than 0.25 s across 35 recorded segments in the lab"
+        },
+        {
+          "value": "266",
+          "what": "Go test functions in 22 packages (November 2026)"
+        },
+        {
+          "value": "3.62 to 0.30 s",
+          "what": "Rule counts before and after the rewrite, with 0 differences (25 November 2026)"
+        },
+        {
+          "value": "35.1 to 6.3 MB",
+          "what": "A guide file before and after compression"
+        }
+      ]
+    },
+    {
+      "name": "Tandem",
+      "about": "My AI engineering team, and how it checks itself. In daily use.",
+      "url": "https://crestrondude.github.io/portfolio/work/tandem/",
+      "facts": {
+        "status": "Internal, in daily use since October 2026. It is how I build, not something I sell.",
+        "my part": "I designed it, I run it and I decide what ships",
+        "stack": "Claude Code, Grok CLI, Ollama, PowerShell 7 and 5.1, C#, Node.js, three.js, FFmpeg"
+      },
+      "results": [
+        {
+          "value": "93%",
+          "what": "Score for a small local model with Tandem on 29 questions, against 62% alone (1 November 2026)"
+        },
+        {
+          "value": "380",
+          "what": "Self-checks passing on both PowerShell 7 and 5.1 (19 November 2026)"
+        },
+        {
+          "value": "768",
+          "what": "Text elements on its dashboard that pass the contrast audit"
+        },
+        {
+          "value": "731",
+          "what": "Lessons kept and searchable (November 2026)"
+        },
+        {
+          "value": "56.7 dB",
+          "what": "Match between the motion studio's own frame and its Remotion export"
+        },
+        {
+          "value": "79%",
+          "what": "Best of two newer small models on those same questions, so the older one stayed (17 November 2026)"
+        }
+      ]
+    },
+    {
+      "name": "More work",
+      "about": "App store rejection fixes, product films, event screens, client sites, prototypes and this portfolio.",
+      "url": "https://crestrondude.github.io/portfolio/work/more/",
+      "facts": {},
+      "results": []
+    }
+  ],
+  "products": [
+    {
+      "name": "DealerSign",
+      "state": "Live, for 16 kinds of business",
+      "for": "Dealers, restaurants, gyms and other businesses with screens on the wall",
+      "earns": "Plans and player licences through Stripe"
+    },
+    {
+      "name": "PREMIUM NOVA PLAYER",
+      "state": "On the Amazon Appstore, for Vega OS and Fire OS",
+      "for": "People with their own playlists and a TV",
+      "earns": "Subscriptions through each store's own billing"
+    },
+    {
+      "name": "AI Digital Humans",
+      "state": "Live in shadow mode: nothing is sent or refunded without a person",
+      "for": "Support and back-office teams",
+      "earns": "Accounts, trials and billing through Stripe"
+    },
+    {
+      "name": "Cahoni AI",
+      "state": "Live on the web, with Windows and macOS apps",
+      "for": "Contractors who write quotes",
+      "earns": "Plans and limits through Stripe"
+    },
+    {
+      "name": "Rejection Rescue",
+      "state": "Live since 7 December 2026",
+      "for": "Developers whose app was refused by a store",
+      "earns": "A one-off sale of the full fix through Stripe"
+    },
+    {
+      "name": "In-car home alarm app",
+      "state": "In development",
+      "for": "Drivers with an alarm at home",
+      "earns": "Nothing yet, it isn't on sale"
+    },
+    {
+      "name": "Smart Home Hub",
+      "state": "Working prototype on Vega OS, with its cloud deployed",
+      "for": "Homes with a Fire TV",
+      "earns": "A subscription through Amazon, built but not on sale"
+    },
+    {
+      "name": "Atlas",
+      "state": "In production at a global food company",
+      "for": "Companies with many meeting rooms",
+      "earns": "Client work"
+    },
+    {
+      "name": "Tandem",
+      "state": "In daily use since October 2026",
+      "for": "Me",
+      "earns": "It is how I build, not something I sell"
+    },
+    {
+      "name": "Live media server",
+      "state": "Internal engineering project",
+      "for": "My own streaming work",
+      "earns": "Not for sale"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Vega SDK 2.0, React Native for Vega",
+      "area": "Vega OS",
+      "use": "Apps for Amazon's newest Fire TV sticks",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player",
+        "dealersign",
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Vega W3C media player",
+      "area": "Vega OS",
+      "use": "Live channels, films, and two channels side by side",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Amazon In-App Purchasing for Vega",
+      "area": "Vega OS",
+      "use": "A subscription in Amazon's store",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Vega WebView",
+      "area": "Vega OS",
+      "use": "A web player packed as an app",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Vega navigation, storage and device modules",
+      "area": "Vega OS",
+      "use": "Screens, settings, and what the stick underneath can do",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "SVG and vector icons for Vega",
+      "area": "Vega OS",
+      "use": "Dials, keypads and room pages, drawn for a TV",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Vega CLI, VPKG packages",
+      "area": "Vega OS",
+      "use": "Building, trying it on a stick, and sending it to the store",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "C++ Turbo Module, Vega Task Manager",
+      "area": "Vega OS",
+      "use": "A task in the background, measured on a stick and then left out",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "react-native-tvos, Kotlin",
+      "area": "TV apps",
+      "use": "Fire OS, Android TV and Google TV",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Media3 and ExoPlayer",
+      "area": "TV apps",
+      "use": "Playback on Fire OS, Android TV and Google TV",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "BrightScript, SceneGraph, BrighterScript",
+      "area": "TV apps",
+      "use": "A native Roku app",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Amazon Appstore SDK",
+      "area": "TV apps",
+      "use": "Subscriptions on Fire OS",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Google Play Billing 9, Roku Pay",
+      "area": "TV apps",
+      "use": "Subscriptions on Android TV and Roku",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Amazon App Submission API",
+      "area": "TV apps",
+      "use": "Store releases from a script",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Samsung Tizen, LG webOS, BrightSign",
+      "area": "TV apps",
+      "use": "Signage through one web player",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Claude, including computer use",
+      "area": "AI and agents",
+      "use": "Agents that work inside real web tools, drafting, reading documents",
+      "state": "In production or daily use",
+      "projects": [
+        "ai-digital-humans",
+        "cahoni"
+      ]
+    },
+    {
+      "name": "Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5",
+      "area": "AI and agents",
+      "use": "One for each kind of work, with Grok 4.7 next in line. An answer in the wrong shape is dropped",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "GPT-4o and Grok",
+      "area": "AI and agents",
+      "use": "Fallback providers behind one interface",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "Model Context Protocol (MCP)",
+      "area": "AI and agents",
+      "use": "A server in one file, for the revision of July 2026 and the ones before. Your own assistant searches my work, or changes an old program after its person says yes",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Playwright and Chromium",
+      "area": "AI and agents",
+      "use": "Isolated browser sessions that an agent drives, some inside serverless functions",
+      "state": "In production or daily use",
+      "projects": [
+        "ai-digital-humans"
+      ]
+    },
+    {
+      "name": "pgvector",
+      "area": "AI and agents",
+      "use": "Private memory: search past work by meaning",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "ElevenLabs, Web Speech API",
+      "area": "AI and agents",
+      "use": "Speaking and listening in the browser and on phones",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "Approval gates, kill switches, signed receipts",
+      "area": "AI and agents",
+      "use": "Keeping a person in charge, with proof",
+      "state": "In production or daily use",
+      "projects": [
+        "ai-digital-humans"
+      ]
+    },
+    {
+      "name": "Question sets with known answers",
+      "area": "AI and agents",
+      "use": "Deciding which model does a job, and whether a newer one replaces it",
+      "state": "In production or daily use",
+      "projects": [
+        "tandem"
+      ]
+    },
+    {
+      "name": "Ollama",
+      "area": "AI and agents",
+      "use": "Local models for private or cheap work",
+      "state": "In production or daily use",
+      "projects": [
+        "tandem"
+      ]
+    },
+    {
+      "name": "Claude Code and Grok CLI",
+      "area": "AI and agents",
+      "use": "A team of agents that build and check each other",
+      "state": "In production or daily use",
+      "projects": [
+        "tandem"
+      ]
+    },
+    {
+      "name": "ONNX Runtime",
+      "area": "AI and agents",
+      "use": "Neural upscaling on a normal PC",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "whisper.cpp",
+      "area": "AI and agents",
+      "use": "Captions timed to each word",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Model2Vec",
+      "area": "AI and agents",
+      "use": "Answers in the browser, without a server",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Next.js 15 and 16, React 19, TypeScript",
+      "area": "Web and SaaS",
+      "use": "Dashboards, portals, marketing sites",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign",
+        "cahoni",
+        "ai-digital-humans"
+      ]
+    },
+    {
+      "name": "NestJS 12",
+      "area": "Web and SaaS",
+      "use": "Large typed APIs with OpenAPI documents",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign",
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "PostgreSQL with row-level security",
+      "area": "Web and SaaS",
+      "use": "Keeping customers apart inside the database",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Prisma 7",
+      "area": "Web and SaaS",
+      "use": "Data models and migrations",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "area": "Web and SaaS",
+      "use": "Accounts, storage and realtime",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni",
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Redis 8, BullMQ",
+      "area": "Web and SaaS",
+      "use": "Queues that survive an outage",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "Stripe",
+      "area": "Web and SaaS",
+      "use": "Subscriptions, licences, customer portal, webhooks, one-off sales and refunds",
+      "state": "In production or daily use",
+      "projects": []
+    },
+    {
+      "name": "QuickBooks Online, Google Slides, Brevo",
+      "area": "Web and SaaS",
+      "use": "Accounting, live presentations, email",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "docx, exceljs, pptxgenjs",
+      "area": "Web and SaaS",
+      "use": "Word, Excel and PowerPoint files from the same data",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "Service workers, Cache Storage",
+      "area": "Web and SaaS",
+      "use": "Players that keep running offline",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "three.js",
+      "area": "Web and SaaS",
+      "use": "A 3D globe that drills down to one device",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "WebGL 2, GLSL",
+      "area": "Web and SaaS",
+      "use": "A rendering engine of my own, with lights, reflections and film grain",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Chrome extension",
+      "area": "Web and SaaS",
+      "use": "Clipping a web page into a quote",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "Weather, news and city open data",
+      "area": "Web and SaaS",
+      "use": "Environment Canada, US National Weather Service, RSS, City of Toronto",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Crestron, Q-SYS, AMX, RTI",
+      "area": "AV and control",
+      "use": "Programming homes, offices and boats",
+      "state": "In production or daily use",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Microsoft Teams Rooms",
+      "area": "AV and control",
+      "use": "Monitoring, self-repair and updates",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "Microsoft 365: Graph, Intune, Exchange, SharePoint",
+      "area": "AV and control",
+      "use": "Room calendars, call records, service health and device compliance",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "Crestron, AMX, Q-SYS, Extron, Kramer, Sony, Samsung, LG, Shure, PJLink",
+      "area": "AV and control",
+      "use": "One control library: 17 drivers, 45 commands",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "Dante",
+      "area": "AV and control",
+      "use": "Reading audio routes and clock health",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "HDMI-CEC, Samsung MDC, LG RS-232",
+      "area": "AV and control",
+      "use": "Display power from a small player",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "Raspberry Pi 5, Python, systemd",
+      "area": "AV and control",
+      "use": "A signage player with signed updates",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "dealersign"
+      ]
+    },
+    {
+      "name": "SwiftUI, Swift concurrency",
+      "area": "Phone and car",
+      "use": "iPhone and iPad",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "CarPlay templates",
+      "area": "Phone and car",
+      "use": "Lists, details and alerts on the car screen",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "App Intents, Siri, Core Location",
+      "area": "Phone and car",
+      "use": "Voice, shortcuts and places",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "Kotlin, Jetpack Compose",
+      "area": "Phone and car",
+      "use": "Android phones, tablets and foldables",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "Android for Cars App Library",
+      "area": "Phone and car",
+      "use": "Android Auto",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "APNs over HTTP/2, FCM v1",
+      "area": "Phone and car",
+      "use": "Push without a third party between",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "C#, .NET 10, WinUI 3, Windows App SDK",
+      "area": "Windows and desktop",
+      "use": "A native Windows app for mouse, touch, pen, keyboard and gamepad",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "AdaptiveMediaSource, FFmpeg",
+      "area": "Windows and desktop",
+      "use": "Two video engines behind one player",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "Microsoft Store purchases, DPAPI, media controls, picture in picture",
+      "area": "Windows and desktop",
+      "use": "The parts people expect from a Windows app",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "PowerShell 5.1 and 7, Windows Server",
+      "area": "Windows and desktop",
+      "use": "Agents and servers for managed Windows estates",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "AppContainer",
+      "area": "Windows and desktop",
+      "use": "A sandbox for code a model wrote",
+      "state": "In production or daily use",
+      "projects": [
+        "tandem"
+      ]
+    },
+    {
+      "name": "Electron",
+      "area": "Windows and desktop",
+      "use": "Windows and macOS apps from a web product",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    },
+    {
+      "name": "HLS, low-latency HLS, DASH, fMP4",
+      "area": "Video and streaming",
+      "use": "Packaging for players",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "live-media-server"
+      ]
+    },
+    {
+      "name": "RTMP, RTSP, SRT, WebRTC, MPEG-TS",
+      "area": "Video and streaming",
+      "use": "Live video in and out",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "live-media-server"
+      ]
+    },
+    {
+      "name": "TR 101 290, SCTE-35",
+      "area": "Video and streaming",
+      "use": "Broadcast signal checks and cue markers",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "live-media-server"
+      ]
+    },
+    {
+      "name": "FFmpeg",
+      "area": "Video and streaming",
+      "use": "Transcoding, inspection, film rendering",
+      "state": "In production or daily use",
+      "projects": [
+        "live-media-server",
+        "more"
+      ]
+    },
+    {
+      "name": "M3U, XMLTV",
+      "area": "Video and streaming",
+      "use": "Playlists and TV guides at scale",
+      "state": "In production or daily use",
+      "projects": [
+        "premium-nova-player"
+      ]
+    },
+    {
+      "name": "VMAF, PSNR, SSIM",
+      "area": "Video and streaming",
+      "use": "Measuring picture quality",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "more"
+      ]
+    },
+    {
+      "name": "Alexa Smart Home API v3",
+      "area": "Voice and smart home",
+      "use": "17 capability interfaces and state reports",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Alexa custom skills",
+      "area": "Voice and smart home",
+      "use": "Questions about the house",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Home Assistant WebSocket and REST APIs",
+      "area": "Voice and smart home",
+      "use": "Live states, commands and device pairing",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Zigbee, Z-Wave and Matter",
+      "area": "Voice and smart home",
+      "use": "Pairing screens, through Home Assistant",
+      "state": "Prototype, or not yet run on the hardware",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "area": "Cloud and operations",
+      "use": "Web apps, APIs and browser sessions",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign",
+        "cahoni",
+        "ai-digital-humans"
+      ]
+    },
+    {
+      "name": "AWS SAM, Lambda, API Gateway WebSocket, DynamoDB",
+      "area": "Cloud and operations",
+      "use": "The bridge between Alexa and a home",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "smart-home-hub"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "area": "Cloud and operations",
+      "use": "Tests, emulators and signed builds",
+      "state": "In production or daily use",
+      "projects": [
+        "dealersign",
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "Prometheus, OpenAPI, server-sent events",
+      "area": "Cloud and operations",
+      "use": "Metrics, API documents, live screens",
+      "state": "Built and tested, not public yet",
+      "projects": [
+        "live-media-server",
+        "in-car-home-alarm"
+      ]
+    },
+    {
+      "name": "Power BI, KQL",
+      "area": "Cloud and operations",
+      "use": "Reports on a fleet over time",
+      "state": "In production or daily use",
+      "projects": [
+        "atlas"
+      ]
+    },
+    {
+      "name": "Sentry",
+      "area": "Cloud and operations",
+      "use": "Error reports",
+      "state": "In production or daily use",
+      "projects": [
+        "cahoni"
+      ]
+    }
+  ]
+}
