@@ -6,7 +6,7 @@ A TV player for the playlists you already have.
 
 <sub>The newest home screen, here in the Windows app. Films in these screens are Blender Foundation open movies (CC BY).</sub>
 
-- **Status:** on the Amazon Appstore for Fire TV, in a [Vega OS version](https://www.amazon.com/dp/B0HRVFWBSR) and a [Fire OS version](https://www.amazon.com/dp/B0HRSQCRPB). Android TV, Roku and Windows versions are built and tested, not yet public.
+- **Status:** on the Amazon Appstore for Fire TV, in a [Vega OS version](https://www.amazon.com/dp/B0HRVFWBSR) and a [Fire OS version](https://www.amazon.com/dp/B0HRSQCRPB). The Windows version is ready for the Microsoft Store. Android TV and Roku versions are built and tested. Those three are not public yet.
 - **Support site:** [crestrondude.github.io/nova-player](https://crestrondude.github.io/nova-player/)
 - **My part:** product, spec, architecture, directing the build, testing on real TVs and sticks, store submissions
 - **Stack:** TypeScript, React Native for Vega, react-native-tvos, Kotlin, Media3, BrightScript, C#, .NET 10, WinUI 3
@@ -35,7 +35,7 @@ People with their own playlists end up with players that are slow on a Fire TV s
 | Fire TV on Fire OS | react-native-tvos, Kotlin, Media3, Amazon Appstore SDK | On the Amazon Appstore |
 | Android TV and Google TV | The same app with Google Play Billing and MediaSession | Built and tested, not public yet |
 | Roku | BrightScript, SceneGraph, Roku Pay | Runs on a real Roku, not public yet |
-| Windows PCs | C#, .NET 10, WinUI 3, Windows App SDK, FFmpeg, Microsoft Store purchases | Built and tested, not public yet |
+| Windows PCs | C#, .NET 10, WinUI 3, Windows App SDK, FFmpeg, Microsoft Store purchases | Ready for the Microsoft Store, not public yet |
 
 ## On Vega OS
 
@@ -86,7 +86,7 @@ The Fire OS version came out of the same source. The guide, the search, the sett
 | 208 to 50 MB | Graphics memory on the same TV, before and after (12 December 2026) |
 | 2,244 | Automated tests across the four codebases, many of them the same cases ported (December 2026) |
 | 94 of 94 | Windows input checks with injected mouse, touch and pen (14 December 2026) |
-| 13 of 13 | Tests in Microsoft's app certification kit (14 December 2026) |
+| 13 of 13 | Required tests in Microsoft's app certification kit, on x64 and ARM64 (17 December 2026) |
 | 77 of 83 | Fire OS devices on Amazon's list supported |
 | 9 days | From the first line of the Vega OS version to Amazon's store (11 to 20 November 2026) |
 | 1,087 | Automated tests for the Vega OS version alone (13 December 2026) |
