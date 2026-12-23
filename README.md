@@ -13,7 +13,7 @@
 
 I'm CrestronDude, a full-stack and AI developer in Ontario, Canada. I started out programming Crestron rooms. Now I build whole products: the cloud behind them, the apps on the TV, phone, car and desktop, and the AI that does the work in between.
 
-**[Walk through the hall](https://crestrondude.github.io/portfolio/)** to see the work running, break it and watch it recover, or [watch the film](https://crestrondude.github.io/portfolio/film/) in 43 seconds. Or read on here: every project has its own page, with the architecture, the results and the bugs that taught me something.
+**[Walk through the hall](https://crestrondude.github.io/portfolio/)** to see the work running, break it and watch it recover, or [watch the film](https://crestrondude.github.io/portfolio/film/) in 49 seconds. Or read on here: every project has its own page, with the architecture, the results and the bugs that taught me something.
 
 **Open for projects:** apps for [Amazon's new Vega OS](https://crestrondude.github.io/portfolio/vega-os/), [AI for the product you already have](https://crestrondude.github.io/portfolio/ai/), [TV and streaming apps](https://crestrondude.github.io/portfolio/services/tv-apps/) for Roku, Fire TV and Android TV, [web](https://crestrondude.github.io/portfolio/services/web-and-saas/) and [AI](https://crestrondude.github.io/portfolio/services/ai-agents/) work, [Crestron, Q-SYS, AMX and Microsoft 365](https://crestrondude.github.io/portfolio/services/av-and-meeting-rooms/). [Sketch yours](https://crestrondude.github.io/portfolio/start/) and the site draws the system while you choose, or write to [admin@intelligentai.services](mailto:admin@intelligentai.services).
 
@@ -67,6 +67,13 @@ claude mcp add crestrondude -- node "$PWD/mcp.mjs"
 ## Work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="work/humanvault.md"><img src="assets/cards/humanvault.webp" alt="The Verification tab of a HumanVault project"></a>
+      <h3><a href="work/humanvault.md">HumanVault</a></h3>
+      Training data made by people who proved they are human, each file signed. Live since December 2026.
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="work/atlas.md"><img src="assets/cards/atlas.webp" alt="The Atlas operations board"></a>
@@ -133,6 +140,7 @@ claude mcp add crestrondude -- node "$PWD/mcp.mjs"
 
 | You need | I have already built |
 |---|---|
+| Answers or data that must come from a real person | [HumanVault](work/humanvault.md), where everyone who answers proved with World ID that they are human, and every file can be checked |
 | An app for Amazon's Vega OS | [A player](work/premium-nova-player.md#on-vega-os) that was in Amazon's store nine days after its first line |
 | A TV app for the other systems | [The same player](work/premium-nova-player.md) on Fire OS, Android TV and Roku |
 | An AI feature people can trust at work | [Digital workers](work/ai-digital-humans.md) that wait for a person before a refund, and [quotes by voice](work/cahoni.md) where code does the sums |

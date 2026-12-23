@@ -41,10 +41,10 @@ Today's models can also go into a product that exists already, new or old. [How 
 
 | SDK or platform | What I used it for | Where |
 |---|---|---|
-| Claude, including computer use | Agents that work inside real web tools, drafting, reading documents | [AI Digital Humans](work/ai-digital-humans.md), [Cahoni AI](work/cahoni.md), live |
+| Claude, including computer use | Agents that work inside real web tools, drafting, reading documents, suggestions that people check | [AI Digital Humans](work/ai-digital-humans.md), [Cahoni AI](work/cahoni.md), [HumanVault](work/humanvault.md), live |
 | Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 | One for each kind of work, with Grok 4.7 next in line. An answer in the wrong shape is dropped | [Rejection Rescue](work/more.md#rejection-rescue), live |
 | GPT-4o and Grok | Fallback providers behind one interface | [Cahoni AI](work/cahoni.md), live |
-| Model Context Protocol (MCP) | A server in one file, for the revision of July 2026 and the ones before. Your own assistant searches my work, or changes an old program after its person says yes | [This portfolio](work/more.md#this-portfolio), live |
+| Model Context Protocol (MCP) | A server in one file, for the revision of July 2026 and the ones before. Your own assistant searches my work, or changes an old program after its person says yes | [This portfolio](work/more.md#this-portfolio), live. A company's assistant runs its projects in [HumanVault](work/humanvault.md), live |
 | Playwright and Chromium | Isolated browser sessions that an agent drives, some inside serverless functions | [AI Digital Humans](work/ai-digital-humans.md), live |
 | pgvector | Private memory: search past work by meaning | [Cahoni AI](work/cahoni.md), live |
 | ElevenLabs, Web Speech API | Speaking and listening in the browser and on phones | [Cahoni AI](work/cahoni.md), live |
@@ -60,13 +60,15 @@ Today's models can also go into a product that exists already, new or old. [How 
 
 | SDK or platform | What I used it for | Where |
 |---|---|---|
-| Next.js 15 and 16, React 19, TypeScript | Dashboards, portals, marketing sites | [DealerSign](work/dealersign.md), [Cahoni AI](work/cahoni.md), [AI Digital Humans](work/ai-digital-humans.md), live |
+| Next.js 15 and 16, React 19, TypeScript | Dashboards, portals, marketing sites | [HumanVault](work/humanvault.md), [DealerSign](work/dealersign.md), [Cahoni AI](work/cahoni.md), [AI Digital Humans](work/ai-digital-humans.md), live |
 | NestJS 12 | Large typed APIs with OpenAPI documents | [DealerSign](work/dealersign.md), live. [Alarm app](work/in-car-home-alarm.md), tested |
-| PostgreSQL with row-level security | Keeping customers apart inside the database | [DealerSign](work/dealersign.md), live |
+| PostgreSQL with row-level security | Keeping customers apart inside the database, and rules the database holds by itself | [DealerSign](work/dealersign.md), [HumanVault](work/humanvault.md), live |
 | Prisma 7 | Data models and migrations | [DealerSign](work/dealersign.md), live |
-| Supabase | Accounts, storage and realtime | [Cahoni AI](work/cahoni.md), [DealerSign](work/dealersign.md), live |
+| Supabase | Accounts, storage and realtime | [Cahoni AI](work/cahoni.md), [DealerSign](work/dealersign.md), [HumanVault](work/humanvault.md), live |
+| World ID 4.0 and 3.0, MiniKit | One account for each real person, without their name, and a mini app inside World App | [HumanVault](work/humanvault.md), live |
+| Signed exports, Merkle proofs, W3C Verifiable Credentials | Files and single records that anyone can check in a browser, without an account | [HumanVault](work/humanvault.md), live |
 | Redis 8, BullMQ | Queues that survive an outage | [Alarm app](work/in-car-home-alarm.md), tested |
-| Stripe | Subscriptions, licences, customer portal, webhooks, one-off sales and refunds | Four products, live |
+| Stripe | Subscriptions, licences, customer portal, webhooks, one-off sales and refunds | Five products, live |
 | QuickBooks Online, Google Slides, Brevo | Accounting, live presentations, email | [Cahoni AI](work/cahoni.md), live |
 | docx, exceljs, pptxgenjs | Word, Excel and PowerPoint files from the same data | [Cahoni AI](work/cahoni.md), live |
 | Service workers, Cache Storage | Players that keep running offline | [DealerSign](work/dealersign.md), live |
@@ -133,7 +135,7 @@ Today's models can also go into a product that exists already, new or old. [How 
 
 | Platform | What I used it for | Where |
 |---|---|---|
-| Vercel | Web apps, APIs and browser sessions | [DealerSign](work/dealersign.md), [Cahoni AI](work/cahoni.md), [AI Digital Humans](work/ai-digital-humans.md), live |
+| Vercel | Web apps, APIs and browser sessions | [HumanVault](work/humanvault.md), [DealerSign](work/dealersign.md), [Cahoni AI](work/cahoni.md), [AI Digital Humans](work/ai-digital-humans.md), live |
 | AWS SAM, Lambda, API Gateway WebSocket, DynamoDB | The bridge between Alexa and a home | [Smart Home Hub](work/smart-home-hub.md), deployed |
 | GitHub Actions | Tests, emulators and signed builds | [DealerSign](work/dealersign.md) and [Alarm app](work/in-car-home-alarm.md), in daily use |
 | Prometheus, OpenAPI, server-sent events | Metrics, API documents, live screens | [Media server](work/live-media-server.md), [Alarm app](work/in-car-home-alarm.md), tested |
