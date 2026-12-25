@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://crestrondude.github.io/portfolio/sitemap.xml

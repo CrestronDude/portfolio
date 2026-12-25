@@ -1,0 +1,1 @@
+import{b as s}from"./part-LNVIBIL6.js";import"./part-J6WJ55J4.js";import"./part-NZCH4CZH.js";var e=document.querySelector("[data-drawing]"),r=e?.querySelector("[data-fault]");e&&new IntersectionObserver(([t])=>e.classList.toggle("runs",t.isIntersecting)).observe(e);e&&r&&s(r,t=>e.classList.toggle("cut",!t.cable||t.loss>.5));
