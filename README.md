@@ -26,12 +26,31 @@ curl -O https://crestrondude.github.io/portfolio/mcp.mjs
 claude mcp add crestrondude -- node "$PWD/mcp.mjs"
 ```
 
+## Build one yourself
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://crestrondude.github.io/portfolio/learn/quote-app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/quote-app.webp"><source type="image/avif" srcset="assets/cards/moving/quote-app.avif"><img src="assets/cards/moving/quote-app.webp" width="640" alt="Ten sheets of glass stand on top of each other, one for each stage of the build, from: it hears you, to: it goes live"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      I write down how these systems are built, and what broke on the way. The first build is a quote app that listens: say the job out loud, and it writes the priced quote.
+      <ul>
+        <li><b>Stage 1 is free.</b> <a href="https://crestrondude.substack.com/p/speech-to-text-in-the-browser">Speech to text in the browser</a>, with no API key and no server. The <a href="https://github.com/CrestronDude/quote-app-that-listens">code is on GitHub</a></li>
+        <li><b>10 stages</b>, one a week, from an empty folder to a live site that takes payments</li>
+        <li><b>7 stories</b> of what broke, each with a film: <a href="https://crestrondude.substack.com/p/change-one-score">one changed score</a>, <a href="https://crestrondude.substack.com/p/agents-dont-get-to-say-done">agents that say done</a>, <a href="https://crestrondude.substack.com/p/saved-but-never-sent">an alarm that was never sent</a></li>
+      </ul>
+      <a href="https://crestrondude.github.io/portfolio/learn/">Everything there is to learn</a>, or <a href="https://crestrondude.substack.com/subscribe">get it by email</a>
+    </td>
+  </tr>
+</table>
+
 ## Apps for Amazon's Vega OS
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://crestrondude.github.io/portfolio/vega-os/"><img src="assets/screens/premium-nova-player/vega-os-guide.webp" alt="The TV guide of PREMIUM NOVA PLAYER on a Fire TV stick with Vega OS"></a>
+      <a href="https://crestrondude.github.io/portfolio/vega-os/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/vega-os.webp"><source type="image/avif" srcset="assets/cards/moving/vega-os.avif"><img src="assets/cards/moving/vega-os.webp" width="640" alt="The words 9 days in large 3D letters. Behind them, PREMIUM NOVA PLAYER on Vega OS: its home screen and live TV"></picture></a>
     </td>
     <td width="50%" valign="top">
       Amazon's newest Fire TV sticks run Vega OS, a system of their own, and Android apps don't run on it. I build for it with the Vega SDK 2.0 and React Native, and test on real sticks.
@@ -50,7 +69,7 @@ claude mcp add crestrondude -- node "$PWD/mcp.mjs"
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://crestrondude.github.io/portfolio/ai/"><img src="assets/cards/ai.webp" alt="A stock program in the style of the nineties on a lit screen. Above it a question, Do we have any HDMI cables left?, and at its prompt the code that answers it, 1 2040"></a>
+      <a href="https://crestrondude.github.io/portfolio/ai/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/ai.webp"><source type="image/avif" srcset="assets/cards/moving/ai.avif"><img src="assets/cards/moving/ai.webp" width="640" alt="The code 1 2040 in large 3D letters. Behind it, an old stock program with its answer to that code"></picture></a>
     </td>
     <td width="50%" valign="top">
       It can be a new web app, or a program from the nineties that nobody dares to touch. I put today's models beside it, such as Claude Opus 5.5 and Grok 4.7, and what works stays as it is.
@@ -69,67 +88,67 @@ claude mcp add crestrondude -- node "$PWD/mcp.mjs"
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="work/humanvault.md"><img src="assets/cards/humanvault.webp" alt="The Verification tab of a HumanVault project"></a>
+      <a href="work/humanvault.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/humanvault.webp"><source type="image/avif" srcset="assets/cards/moving/humanvault.avif"><img src="assets/cards/moving/humanvault.webp" width="640" alt="Three screens of HumanVault side by side. The one in the middle checks a signed file"></picture></a>
       <h3><a href="work/humanvault.md">HumanVault</a></h3>
       Training data made by people who proved they are human, each file signed. Live since December 2026.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/atlas.md"><img src="assets/cards/atlas.webp" alt="The Atlas operations board"></a>
+      <a href="work/atlas.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/atlas.webp"><source type="image/avif" srcset="assets/cards/moving/atlas.avif"><img src="assets/cards/moving/atlas.webp" width="640" alt="A wall of screens with boards, timelines and room cards from Atlas"></picture></a>
       <h3><a href="work/atlas.md">Atlas</a></h3>
       Every meeting room watched, repaired and ready before the call. In production at a global food company.
     </td>
     <td width="50%" valign="top">
-      <a href="work/dealersign.md"><img src="assets/cards/dealersign.webp" alt="A car for sale on a DealerSign screen"></a>
+      <a href="work/dealersign.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/dealersign.webp"><source type="image/avif" srcset="assets/cards/moving/dealersign.avif"><img src="assets/cards/moving/dealersign.webp" width="640" alt="DealerSign screens on a turning drum: a car for sale, a dinner menu and more"></picture></a>
       <h3><a href="work/dealersign.md">DealerSign</a></h3>
       Signage that updates itself, on the TVs you already own. Live, for 16 kinds of business.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/premium-nova-player.md"><img src="assets/cards/premium-nova-player.webp" alt="The home screen of PREMIUM NOVA PLAYER"></a>
+      <a href="work/premium-nova-player.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/premium-nova-player.webp"><source type="image/avif" srcset="assets/cards/moving/premium-nova-player.avif"><img src="assets/cards/moving/premium-nova-player.webp" width="640" alt="Two rows of screens with PREMIUM NOVA PLAYER pass on the left and on the right"></picture></a>
       <h3><a href="work/premium-nova-player.md">PREMIUM NOVA PLAYER</a></h3>
       A TV player for the playlists you already have. On the Amazon Appstore for Vega OS and Fire OS.
     </td>
     <td width="50%" valign="top">
-      <a href="work/ai-digital-humans.md"><img src="assets/cards/ai-digital-humans.webp" alt="The review queue of AI Digital Humans"></a>
+      <a href="work/ai-digital-humans.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/ai-digital-humans.webp"><source type="image/avif" srcset="assets/cards/moving/ai-digital-humans.avif"><img src="assets/cards/moving/ai-digital-humans.webp" width="640" alt="Three screens of AI Digital Humans, one behind the other. On the front one, requests wait for a person"></picture></a>
       <h3><a href="work/ai-digital-humans.md">AI Digital Humans</a></h3>
       Digital workers that use the software your team already uses. Live, with a person approving every risky step.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/cahoni.md"><img src="assets/cards/cahoni.webp" alt="A finished quote from Cahoni AI"></a>
+      <a href="work/cahoni.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/cahoni.webp"><source type="image/avif" srcset="assets/cards/moving/cahoni.avif"><img src="assets/cards/moving/cahoni.webp" width="640" alt="A quote from Cahoni AI on a lit screen. In front of it, a voice as a row of moving bars"></picture></a>
       <h3><a href="work/cahoni.md">Cahoni AI</a></h3>
       Say the job out loud. Cahoni AI writes the quote. Live on the web, Windows and macOS.
     </td>
     <td width="50%" valign="top">
-      <a href="work/in-car-home-alarm.md"><img src="assets/cards/in-car-home-alarm.webp" alt="The in-car home alarm app on three phones"></a>
+      <a href="work/in-car-home-alarm.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/in-car-home-alarm.webp"><source type="image/avif" srcset="assets/cards/moving/in-car-home-alarm.avif"><img src="assets/cards/moving/in-car-home-alarm.webp" width="640" alt="The in-car home alarm app on three phones: armed, a question before disarming, and an alarm in large text"></picture></a>
       <h3><a href="work/in-car-home-alarm.md">In-car home alarm app</a></h3>
       Your home's alarm on the car screen, through CarPlay and Android Auto. In development.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/smart-home-hub.md"><img src="assets/cards/smart-home-hub.webp" alt="A room page of Smart Home Hub on a TV"></a>
+      <a href="work/smart-home-hub.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/smart-home-hub.webp"><source type="image/avif" srcset="assets/cards/moving/smart-home-hub.avif"><img src="assets/cards/moving/smart-home-hub.webp" width="640" alt="Screens of Smart Home Hub circle its living room page: a door, a thermostat and a countdown"></picture></a>
       <h3><a href="work/smart-home-hub.md">Smart Home Hub</a></h3>
       A whole-house control panel for Fire TV sticks with Vega OS, and an Alexa skill on AWS. Working prototype.
     </td>
     <td width="50%" valign="top">
-      <a href="work/live-media-server.md"><img src="assets/cards/live-media-server.webp" alt="Signal checks in the live media server"></a>
+      <a href="work/live-media-server.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/live-media-server.webp"><source type="image/avif" srcset="assets/cards/moving/live-media-server.avif"><img src="assets/cards/moving/live-media-server.webp" width="640" alt="Signal checks of the live media server, with feeds coming in as cables of light"></picture></a>
       <h3><a href="work/live-media-server.md">Live media server</a></h3>
       A live video engine in Go that keeps one steady timeline. Internal project.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="work/tandem.md"><img src="assets/cards/tandem.webp" alt="A page design measured by Tandem"></a>
+      <a href="work/tandem.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/tandem.webp"><source type="image/avif" srcset="assets/cards/moving/tandem.avif"><img src="assets/cards/moving/tandem.webp" width="640" alt="Two screens of Tandem joined by cables of light: the steps of a job, and a page design it measured"></picture></a>
       <h3><a href="work/tandem.md">Tandem</a></h3>
       My AI engineering team, and how it checks itself. In daily use.
     </td>
     <td width="50%" valign="top">
-      <a href="work/more.md"><img src="assets/cards/more.webp" alt="One frame of this portfolio's hall, half bare mesh and half finished"></a>
+      <a href="work/more.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cards/moving/more.webp"><source type="image/avif" srcset="assets/cards/moving/more.avif"><img src="assets/cards/moving/more.webp" width="640" alt="The hall of this portfolio, half bare mesh and half finished, between two other pieces of work"></picture></a>
       <h3><a href="work/more.md">More work</a></h3>
       App store rejection fixes, product films, event screens, client sites, prototypes and this portfolio.
     </td>
